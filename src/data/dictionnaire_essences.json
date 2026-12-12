@@ -1,0 +1,71 @@
+{
+  "essences": {
+    "EN": { "nom": "Épinette noire", "latin": "Picea mariana", "type": "Résineux" },
+    "EB": { "nom": "Épinette blanche", "latin": "Picea glauca", "type": "Résineux" },
+    "ER": { "nom": "Épinette rouge", "latin": "Picea rubens", "type": "Résineux" },
+    "EP": { "nom": "Épinette (indifférenciée)", "latin": "Picea spp.", "type": "Résineux" },
+    "SB": { "nom": "Sapin baumier", "latin": "Abies balsamea", "type": "Résineux" },
+    "SA": { "nom": "Sapin baumier", "latin": "Abies balsamea", "type": "Résineux" },
+    "PG": { "nom": "Pin gris", "latin": "Pinus banksiana", "type": "Résineux" },
+    "PB": { "nom": "Pin blanc", "latin": "Pinus strobus", "type": "Résineux" },
+    "PR": { "nom": "Pin rouge", "latin": "Pinus resinosa", "type": "Résineux" },
+    "ML": { "nom": "Mélèze laricin", "latin": "Larix laricina", "type": "Résineux" },
+    "TH": { "nom": "Thuya occidental (Cèdre)", "latin": "Thuja occidentalis", "type": "Résineux" },
+    "PU": { "nom": "Pruche du Canada", "latin": "Tsuga canadensis", "type": "Résineux" },
+    "PE": { "nom": "Peuplier (faux-tremble / baumier)", "latin": "Populus spp.", "type": "Feuillu" },
+    "PT": { "nom": "Peuplier faux-tremble", "latin": "Populus tremuloides", "type": "Feuillu" },
+    "BP": { "nom": "Bouleau à papier (blanc)", "latin": "Betula papyrifera", "type": "Feuillu" },
+    "BB": { "nom": "Bouleau blanc", "latin": "Betula papyrifera", "type": "Feuillu" },
+    "BJ": { "nom": "Bouleau jaune (Merisier)", "latin": "Betula alleghaniensis", "type": "Feuillu" },
+    "ES": { "nom": "Érable à sucre", "latin": "Acer saccharum", "type": "Feuillu" },
+    "EO": { "nom": "Érable rouge (Plaine)", "latin": "Acer rubrum", "type": "Feuillu" },
+    "HG": { "nom": "Hêtre à grandes feuilles", "latin": "Fagus grandifolia", "type": "Feuillu" },
+    "CR": { "nom": "Chêne rouge", "latin": "Quercus rubra", "type": "Feuillu" },
+    "FN": { "nom": "Frêne noir", "latin": "Fraxinus nigra", "type": "Feuillu" },
+    "FI": { "nom": "Feuillus intolérants", "latin": "Peupliers / Bouleaux", "type": "Feuillu" },
+    "FT": { "nom": "Feuillus tolérants", "latin": "Érables / Bouleau jaune", "type": "Feuillu" },
+    "RE": { "nom": "Résineux mélangés", "latin": "Conifères divers", "type": "Résineux" }
+  },
+  "densite": {
+    "A": "Plus de 80 % (très dense)",
+    "B": "61 à 80 % (dense)",
+    "C": "41 à 60 % (semi-ouvert)",
+    "D": "25 à 40 % (clairsemé)"
+  },
+  "hauteur": {
+    "1": "22 m et plus",
+    "2": "17 à 21,9 m",
+    "3": "12 à 16,9 m",
+    "4": "7 à 11,9 m",
+    "5": "4 à 6,9 m",
+    "6": "1,5 à 3,9 m (gaulis)"
+  },
+  "age": {
+    "10": "Jeune (0-20 ans)",
+    "30": "Jeune (21-40 ans)",
+    "50": "Moyen (41-60 ans)",
+    "70": "Mature (61-80 ans)",
+    "90": "Vieux (81-100 ans)",
+    "120": "Très vieux (101 ans et plus)",
+    "JIN": "Jeune inéquienne",
+    "VIN": "Vieille inéquienne",
+    "IRR": "Structure irrégulière"
+  },
+  "origine": {
+    "CT": "Coupe totale",
+    "CPR": "Coupe avec protection de la régénération (CPRS)",
+    "BR": "Brûlis total",
+    "CH": "Chablis total",
+    "ES": "Épidémie sévère d'insectes",
+    "PL": "Plantation",
+    "FR": "Friche"
+  },
+  "terrain": {
+    "EAU": "Plan d'eau (lac, rivière)",
+    "DH": "Dénudé humide (tourbière, marais)",
+    "DS": "Dénudé sec (affleurement rocheux)",
+    "AL": "Aulnaie",
+    "INO": "Terrain inondé",
+    "ANT": "Zone anthropique (chemin, bâtiment)"
+  }
+}

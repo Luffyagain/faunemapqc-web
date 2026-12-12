@@ -1,0 +1,120 @@
+[
+  {
+    "id": "art_orignal_coupes",
+    "especeId": "orignal",
+    "titre": "Lire les jeunes coupes pour repérer l'orignal",
+    "categorie": "Grand gibier",
+    "tempsLecture": "2 min",
+    "resume": "Pourquoi les secteurs perturbés de 5 à 20 ans concentrent le broutement et comment repérer les coulées actives.",
+    "sections": [
+      {
+        "sousTitre": "Où concentrer sa prospection",
+        "texte": "L'orignal recherche la proximité immédiate entre les zones d'alimentation (repousses de feuillus après coupe ou feu) et les peuplements résineux denses qui servent de couvert thermique et de refuge."
+      },
+      {
+        "sousTitre": "Comment utiliser FauneMapQC",
+        "texte": "Active le filtre IQH Orignal sur la carte et cible les lisières où un peuplement feuillu ou mélangé en régénération jouxte une sapinière ou une pessière mature."
+      }
+    ],
+    "indicesTerrain": [
+      "Rameaux de bouleau blanc, érable à épis ou saule cassés entre 1 m et 2,5 m de hauteur",
+      "Souilles humides et frottages sur jeunes résineux à l'approche de l'automne",
+      "Crottins fibreux en été, plus secs et ovales dès les premiers gels"
+    ]
+  },
+  {
+    "id": "art_orignal_carte_ecoforestiere",
+    "especeId": "orignal",
+    "titre": "Orignal : décoder une carte écoforestière",
+    "categorie": "Guide cartographie",
+    "tempsLecture": "6 min",
+    "source": "Adapté d'un dossier de Michel Breton (Aventure Chasse & Pêche, 2005)",
+    "resume": "Apprendre à lire les essences, densités, hauteurs, âges, perturbations et pentes pour repérer les secteurs nourriciers et les dortoirs de l'orignal.",
+    "sections": [
+      {
+        "sousTitre": "À quoi sert la carte écoforestière ?",
+        "texte": "Réalisée par photo-interprétation aérienne à l'échelle 1/20 000, la carte écoforestière découpe la forêt en polygones homogènes. Elle permet de préparer sa prospection à l'avance en repérant les sites nourriciers (repousses feuillues) et les zones de repos (couvert résineux), sans devoir tout parcourir à l'aveugle.\n\nDans FauneMapQC, ces codes correspondent directement aux champs affichés lorsque tu cliques sur un peuplement (gr_ess, cl_dens, cl_haut, cl_age, origine, an_origine)."
+      },
+      {
+        "sousTitre": "1. Types de couvert et surface terrière",
+        "texte": "Les peuplements sont classés selon la surface terrière (ST : somme des surfaces des troncs mesurés à 1,3 m du sol). Les essences non commerciales (saule, aulne, viorne, cerisier) ne sont généralement pas comptées.\n\n• R (Résineux) : plus de 75 % de résineux\n• F (Feuillu) : plus de 75 % de feuillus\n• M (Mélangé) : entre 25 % et 75 % de résineux\n\nPour les peuplements de moins de 7 m, seul le type de couvert (R, F ou M) apparaît souvent. Au-delà de 7 m, on retrouve le groupement d'essences précis."
+      },
+      {
+        "sousTitre": "2. Codes des essences (résineux et feuillus)",
+        "texte": "RÉSINEUX :\n• S : Sapin baumier\n• E : Épinette noire et rouge\n• G : Épinette blanche\n• EPN / EPL : Épinette noire / blanche (plantation)\n• PB / PR / PG : Pin blanc / Pin rouge / Pin gris\n• C : Thuya (cèdre) | PU : Pruche | ME : Mélèze\n\nFEUILLUS :\n• BB : Bouleau blanc | BJ : Bouleau jaune\n• PE : Peuplier | EO : Érable rouge | ER : Érable à sucre\n• FI : Feuillu intolérant (bouleau blanc, peuplier)\n• FT : Feuillu tolérant (chêne, hêtre, frêne)\n• FH : Feuillu humide (orme, frêne noir)\n• FNC : Feuillu non commercial (aulne, noisetier, amélanchier, cerisier)\n\nRègle de lecture : un code doublé signifie plus de 75 % de la surface terrière (ex. SS = sapinière pure, BBBB = bétulaie blanche pure). S'il y a deux essences, la première domine et la seconde est secondaire (ex. SPB = sapin dominant + pin blanc; PGBB = mélangé dominé par le pin gris avec bouleau blanc). Pour un feuillu seul (ex. BB), l'essence dépasse 50 %."
+      },
+      {
+        "sousTitre": "3. Densité du couvert et hauteur des arbres",
+        "texte": "La densité (lettre) indique le pourcentage de couverture des cimes au sol, de fermé (A) à ouvert (D) :\n• A : 80 % à 100 % (couvert très fermé)\n• B : 60 % à 80 %\n• C : 40 % à 60 %\n• D : 25 % à 40 % (couvert ouvert, tiges éparses)\n\nLa hauteur (chiffre) indique la taille moyenne des tiges dominantes :\n• 1 : plus de 22 m | 2 : 17 à 22 m | 3 : 12 à 17 m\n• 4 : 7 à 12 m | 5 : 4 à 7 m\n• 6 : 2 à 4 m | 7 : moins de 2 m (sans code de densité)\n\nExemple : EE D3 = peuplement d'épinette noire/rouge ouvert (25–40 %) d'une hauteur de 12 à 17 m."
+      },
+      {
+        "sousTitre": "4. Classes d'âge (équienne vs inéquienne)",
+        "texte": "Un peuplement équienne regroupe des arbres ayant majoritairement le même âge :\n• 10 : 0 à 20 ans\n• 30 : 21 à 40 ans\n• 50 : 41 à 60 ans\n• 70 : 61 à 80 ans\n• 90 : 81 ans et plus\n\nUn peuplement inéquienne mélange plusieurs classes d'âge :\n• Jin : jeune inéquienne (10 à 80 ans) — secteur à très fort potentiel pour l'orignal, à prospecter en priorité\n• Vin : vieille inéquienne (80 à 120 ans)"
+      },
+      {
+        "sousTitre": "5. Perturbations naturelles et travaux forestiers",
+        "texte": "Les perturbations qui ouvrent la forêt déclenchent une repousse abondante de feuillus : 2 à 10 ans plus tard, ces secteurs réunissent nourriture et abri calme.\n\nPERTURBATIONS NATURELLES :\n• CHT / CHP : Chablis total / partiel\n• BT / BRP : Brûlis total / partiel\n• ES / EL : Épidémie d'insectes grave / légère\n• DT / DP : Dépérissement total / partiel du feuillu\n• VER / VEP : Verglas grave / partiel\n\nTRAVAUX FORESTIERS :\n• CT : Coupe totale | CB : Coupe par bande\n• CPR : Coupe avec protection de la régénération\n• CJ : Coupe de jardinage\n• P, PLN, POLR : Plantation\n• ÉPC : Éclaircie précommerciale (débroussaillage)\n\nAttention : une jeune plantation non débroussaillée attire fortement l'orignal, mais dès qu'elle subit une éclaircie précommerciale (ÉPC), la coupe des feuillus lui fait perdre presque tout intérêt."
+      },
+      {
+        "sousTitre": "6. Classes de pentes et milieux non forestiers",
+        "texte": "PENTES :\n• A : Nulle (0 à 3 %) | B : Faible (4 à 8 %)\n• C : Douce (9 à 15 %) | D : Modérée (16 à 30 %)\n• E : Forte (31 à 40 %) | F : Abrupte (41 % et +)\n• G : Sommet entouré de pentes de 41 % et +\n\nTERRAINS IMPRODUCTIFS / NON FORESTIERS :\n• DH : Dénudé humide (tourbière)\n• DS : Dénudé sec (roc)\n• A : Terrain agricole | LTE : Ligne de transmission"
+      },
+      {
+        "sousTitre": "7. Exemples concrets de lecture",
+        "texte": "• PRBB C2 / 90 EL C : peuplement mélangé à dominance résineuse (pin rouge + bouleau blanc), densité de 40 à 60 % (C), hauteur de 17 à 22 m (2), ayant subi une épidémie légère (EL) en 1990 sur une pente douce (C : 9–15 %).\n\n• BR 95 C : brûlis (BR) survenu en 1995 sur une pente douce (C : 9–15 %).\n\n• A DH : tourbière / dénudé humide (DH) sur pente nulle (A : 0–3 %)."
+      }
+    ],
+    "indicesTerrain": [
+      "Cibler les secteurs Jin (jeunes inéquiennes) et les perturbations vieilles de 2 à 10 ans (CT, CPR, CB, chablis, brûlis)",
+      "Chercher la jonction entre un résineux dense en vallée (dortoir/abri) et un feuillu ou mélangé voisin (alimentation)",
+      "Vérifier qu'une jeune plantation prometteuse n'a pas subi d'éclaircie précommerciale (ÉPC)",
+      "Ne pas négliger les anciennes coupes aux chemins refermés : peu fréquentées par les chasseurs, elles servent de refuge à l'orignal"
+    ]
+  },
+  {
+    "id": "art_gelinotte_lisiere",
+    "especeId": "gelinotte",
+    "titre": "Gélinotte huppée : miser sur les bordures et aulnaies",
+    "categorie": "Petit gibier",
+    "tempsLecture": "2 min",
+    "resume": "Repérer les transitions entre peupliers faux-trembles, bouleaux et couverts de jeunes résineux.",
+    "sections": [
+      {
+        "sousTitre": "Le duo gagnant : tremble et couvert",
+        "texte": "En Haute-Mauricie, la gélinotte fréquente surtout les jeunes peuplements mélangés riches en peuplier faux-tremble et en bouleau, près des chemins forestiers secondaires et des ruisseaux bordés d'aulnes."
+      },
+      {
+        "sousTitre": "Heures clés sur le terrain",
+        "texte": "Les déplacements au sol culminent tôt le matin et en fin d'après-midi, notamment pour ingérer du gravier fin sur les accotements forestiers."
+      }
+    ],
+    "indicesTerrain": [
+      "Bains de poussière secs le long des vieux chemins de gravier",
+      "Fientes cylindriques courtes groupées près d'un tronc couché (poste de tambourinage)",
+      "Présence de trèfle et de petits fruits en bordure ensoleillée"
+    ]
+  },
+  {
+    "id": "art_ours_printemps",
+    "especeId": "ours_noir",
+    "titre": "Ours noir : suivre la ressource alimentaire selon la saison",
+    "categorie": "Grand gibier",
+    "tempsLecture": "2 min",
+    "resume": "Des jeunes pousses printanières aux bleuets des brûlis estivaux, les déplacements suivent le calendrier végétal.",
+    "sections": [
+      {
+        "sousTitre": "Printemps et début d'été",
+        "texte": "À la sortie de la tanière, l'ours cible les milieux humides, les prairies forestières et les bordures dégagées pour brouter graminées, carex et jeunes pousses."
+      },
+      {
+        "sousTitre": "Fin d'été et automne",
+        "texte": "Dès juillet-août, les anciens brûlis, coupes ouvertes et pinèdes claires riches en bleuets et framboises deviennent prioritaires, avant les secteurs à faînes ou noisetiers."
+      }
+    ],
+    "indicesTerrain": [
+      "Souches pourries éventrées et roches retournées pour les fourmis",
+      "Branches cassées dans les arbustes fruitiers ou marques de griffes sur l'écorce",
+      "Fientes volumineuses riches en pépins de baies en fin d'été"
+    ]
+  }
+]

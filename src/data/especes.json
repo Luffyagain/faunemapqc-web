@@ -1,0 +1,317 @@
+[
+  {
+    "id": "orignal",
+    "nom": "Orignal",
+    "latin": "Alces americanus",
+    "categorie": "Grand gibier",
+    "couleur": "#2E7D32",
+    "taxonomie": {
+      "classe": "Mammifères (Mammalia)",
+      "ordre": "Artiodactyles (Artiodactyla)",
+      "famille": "Cervidés (Cervidae)"
+    },
+    "caracteristiques": {
+      "taille": "1,5 à 2,1 m au garrot",
+      "poids": "350 à 600 kg (mâle), 270 à 400 kg (femelle)",
+      "longevite": "15 à 20 ans en nature",
+      "resume": "Plus grand représentant de la famille des cervidés. Reconnaissable à ses longues pattes adaptées à la neige profonde, son museau allongé, sa cloche sous la gorge et les larges bois palmés du mâle."
+    },
+    "habitats_tags": ["Coupe récente", "Milieu humide", "Forêt mixte", "Résineux dense"],
+    "habitat": "Forêts boréales et mixtes composées d'une mosaïque de jeunes perturbations (coupes, brûlis, chablis) pour l'alimentation, de peuplements résineux denses pour l'abri hivernal et de lacs ou milieux humides en été.",
+    "alimentation": "Ramilles de bouleau, peuplier, érable et sapin en hiver ; plantes aquatiques en été.",
+    "abri": "Peuplements résineux ou mixtes denses (sapin/épinette, 12 m+) pour couper le vent et limiter la neige au sol.",
+    "indices": "Frottages sur arbustes, souilles à l'automne, crottins ovales, broutage à hauteur d'épaule (1,5 à 2,5 m).",
+    "reproduction": {
+      "periode": "Fin septembre à mi-octobre (rut)",
+      "details": "Gestation d'environ 8 mois. Mise bas de 1 à 2 faons entre mai et juin dans un secteur isolé et bien protégé (îles, milieux humides, couverts denses)."
+    },
+    "iqh": {
+      "pertinence": "L'IQH de l'orignal repose sur la juxtaposition entre la nourriture et l'abri. Les données écoforestières ciblent les jeunes coupes riches en brout feuillu (origine, an_origine) à proximité de peuplements résineux denses qui interceptent la neige en hiver.",
+      "criteres_cles": [
+        "Nourriture : perturbations récentes de 5 à 20 ans et feuillus/mixtes jeunes (gr_ess, origine, an_origine).",
+        "Abri hivernal : résineux ou mixtes à dominance résineuse denses et hauts (cl_dens A/B, cl_haut 1/2).",
+        "Été et thermorégulation : proximité de l'eau et des milieux humides (co_ter)."
+      ]
+    }
+  },
+  {
+    "id": "ours_noir",
+    "nom": "Ours noir",
+    "latin": "Ursus americanus",
+    "categorie": "Grand gibier",
+    "couleur": "#6D4C41",
+    "taxonomie": {
+      "classe": "Mammifères (Mammalia)",
+      "ordre": "Carnivores (Carnivora)",
+      "famille": "Ursidés (Ursidae)"
+    },
+    "caracteristiques": {
+      "taille": "1,3 à 1,9 m de long (0,7 à 1 m au garrot)",
+      "poids": "90 à 250 kg (mâle), 50 à 120 kg (femelle)",
+      "longevite": "15 à 25 ans en nature",
+      "resume": "Mammifère trapu, excellent grimpeur et nageur doté d'un odorat exceptionnel. Il passe 4 à 6 mois en torpeur hivernale dans une tanière aménagée sous une souche, un chablis ou une cavité rocheuse."
+    },
+    "habitats_tags": ["Coupe récente", "Forêt feuillue", "Milieu humide", "Forêt mixte"],
+    "habitat": "Vastes forêts feuillues, mixtes et boréales offrant une alimentation variée selon les saisons : milieux humides au printemps, coupes récentes riches en petits fruits en été et forêts matures pour le repos et les tanières.",
+    "alimentation": "Omnivore opportuniste : bleuets et framboises dans les coupes/brûlis, faines de hêtre, glands, fourmis.",
+    "abri": "Forêts matures mixtes ou résineuses, chablis et souches pour la tanière hivernale.",
+    "indices": "Souches éventrées, griffures sur troncs de peupliers ou hêtres, sentiers foulés près des petits fruits.",
+    "reproduction": {
+      "periode": "Juin à mi-juillet",
+      "details": "Implantation différée de l'embryon : les 1 à 3 oursons naissent en janvier-février directement dans la tanière hivernale et restent avec leur mère 16 à 18 mois."
+    },
+    "iqh": {
+      "pertinence": "L'ours noir exploite des ressources qui changent à chaque saison. La carte écoforestière permet de localiser les ouvertures productrices de petits fruits, les milieux humides printaniers et les peuplements feuillus matures ou chablis propices aux tanières.",
+      "criteres_cles": [
+        "Été (petits fruits) : coupes récentes et brûlis de moins de 15 ans (origine, an_origine, cl_dens faible).",
+        "Printemps : milieux humides, tourbières et bords de cours d'eau (co_ter).",
+        "Automne et tanières : feuillus matures et zones de chablis (gr_ess, cl_age, perturb)."
+      ]
+    }
+  },
+  {
+    "id": "cerf_virginie",
+    "nom": "Cerf de Virginie",
+    "latin": "Odocoileus virginianus",
+    "categorie": "Grand gibier",
+    "couleur": "#D84315",
+    "taxonomie": {
+      "classe": "Mammifères (Mammalia)",
+      "ordre": "Artiodactyles (Artiodactyla)",
+      "famille": "Cervidés (Cervidae)"
+    },
+    "caracteristiques": {
+      "taille": "0,9 à 1,1 m au garrot",
+      "poids": "60 à 130 kg (mâle), 45 à 80 kg (femelle)",
+      "longevite": "6 à 12 ans en nature",
+      "resume": "Cervidé agile et nerveux reconnaissable au revers blanc de sa queue qu'il dresse en signe d'alerte. En Haute-Mauricie, il évolue près de la limite nordique de son aire de répartition."
+    },
+    "habitats_tags": ["Forêt feuillue", "Forêt mixte", "Coupe récente", "Cédrière"],
+    "habitat": "Forêts feuillues et mixtes entrecoupées de clairières, jeunes coupes et bordures forestières. En hiver, il se regroupe en ravages dans des peuplements résineux denses qui réduisent l'épaisseur de neige au sol.",
+    "alimentation": "Bourgeons d'érables, cèdre (thuya), chêne, plantes herbacées en bordure d'ouvertures.",
+    "abri": "Ravages hivernaux sous couvert dense de thuya, pruche ou sapin réduisant l'accumulation de neige.",
+    "indices": "Pistes étroites en cœur, grattages au sol à l'automne, lignes de broutage nettes sur le cèdre.",
+    "reproduction": {
+      "periode": "Fin octobre à fin novembre (pic vers la mi-novembre)",
+      "details": "Gestation d'environ 200 jours. Naissance de 1 à 2 faons (parfois 3) fin mai ou début juin, au pelage tacheté pour le camouflage."
+    },
+    "iqh": {
+      "pertinence": "À la latitude de La Tuque, la survie hivernale est le principal facteur limitant du cerf. L'IQH évalue en priorité la présence de couverts résineux denses et élevés (interception de la neige et abri thermique) combinés à un brout abondant en lisière.",
+      "criteres_cles": [
+        "Ravage hivernal : résineux matures et denses avec thuya, pruche ou sapin (cl_dens A/B, cl_haut 1/2, gr_ess).",
+        "Nourriture : lisières, coupes partielles et jeunes peuplements feuillus/mixtes (origine, perturb, cl_age).",
+        "Facteur limitant : évite les vastes coupes totales sans couvert résineux adjacent en hiver."
+      ]
+    }
+  },
+  {
+    "id": "lynx_canada",
+    "nom": "Lynx du Canada",
+    "latin": "Lynx canadensis",
+    "categorie": "Prédateur",
+    "couleur": "#F9A825",
+    "taxonomie": {
+      "classe": "Mammifères (Mammalia)",
+      "ordre": "Carnivores (Carnivora)",
+      "famille": "Félidés (Felidae)"
+    },
+    "caracteristiques": {
+      "taille": "0,5 à 0,6 m au garrot (0,8 à 1 m de long)",
+      "poids": "8 à 14 kg",
+      "longevite": "10 à 15 ans en nature",
+      "resume": "Félin boréal parfaitement adapté à la neige poudreuse grâce à ses larges pattes agissant comme des raquettes. Reconnaissable à ses pinceaux noirs aux oreilles et à sa queue courte à pointe entièrement noire."
+    },
+    "habitats_tags": ["Jeune forêt", "Résineux dense", "Coupe récente"],
+    "habitat": "Forêt boréale coniférienne et mixte à dominance résineuse. Alterne entre les jeunes peuplements en régénération très denses (chasse au lièvre) et les vieilles forêts encombrées de chablis (abri et mise bas).",
+    "alimentation": "Spécialiste du lièvre d'Amérique (jusqu'à 80 % de son régime), complété par la gélinotte et l'écureuil.",
+    "abri": "Régénérations résineuses denses (20-40 ans) pour chasser, vieilles forêts avec chablis pour la mise bas.",
+    "indices": "Larges pistes rondes sans griffes (effet raquette), souvent alignées sur les pistes de lièvres.",
+    "reproduction": {
+      "periode": "Mars à avril",
+      "details": "Gestation d'environ 63 jours. Naissance de 1 à 4 chatons en mai ou juin sous des arbres renversés ; le succès reproducteur suit étroitement le cycle décennal du lièvre."
+    },
+    "iqh": {
+      "pertinence": "L'IQH du lynx est directement couplé à celui du lièvre d'Amérique. Les variables écoforestières (classe d'âge, densité, origine) ciblent précisément la fenêtre de régénération (15 à 35 ans) où le couvert bas maximise la densité de proies.",
+      "criteres_cles": [
+        "Chasse : jeunes peuplements résineux ou mixtes denses de 15 à 35 ans (cl_age 10/30, cl_dens A/B, origine).",
+        "Mise bas : vieilles forêts résineuses matures avec débris ligneux et chablis (cl_age 70+, perturb).",
+        "Évitement : coupes très récentes (< 10 ans) et vastes milieux ouverts."
+      ]
+    }
+  },
+  {
+    "id": "lievre_amerique",
+    "nom": "Lièvre d'Amérique",
+    "latin": "Lepus americanus",
+    "categorie": "Petit gibier",
+    "couleur": "#8D6E63",
+    "taxonomie": {
+      "classe": "Mammifères (Mammalia)",
+      "ordre": "Lagomorphes (Lagomorpha)",
+      "famille": "Léporidés (Leporidae)"
+    },
+    "caracteristiques": {
+      "taille": "38 à 52 cm de long",
+      "poids": "1,2 à 2 kg",
+      "longevite": "1 à 5 ans en nature",
+      "resume": "Espèce clé de la forêt boréale dont les effectifs suivent un cycle d'environ 10 ans. Son pelage passe du brun roux en été au blanc pur en hiver, et ses larges pattes arrière facilitent ses déplacements sur la neige."
+    },
+    "habitats_tags": ["Jeune forêt", "Coupe récente", "Résineux dense", "Milieu humide"],
+    "habitat": "Peuplements en régénération très denses (gaulis et jeunes forêts résineuses ou mixtes) et bordures de milieux humides offrant à la fois un fort couvert latéral au sol et des ramilles accessibles en hiver.",
+    "alimentation": "Rameaux et écorces de feuillus et conifères (bouleau, saule, sapin) en hiver ; herbes en été.",
+    "abri": "Gaulis et jeunes peuplements très denses (couvert bas à moins de 3 m) pour échapper aux rapaces.",
+    "indices": "Réseaux de pistes bien tapées en hiver, crottes rondes fibreuses, tiges coupées net en biseau à 45°.",
+    "reproduction": {
+      "periode": "Mars à août (2 à 4 portées par an)",
+      "details": "Gestation d'environ 36 jours. Portées de 2 à 5 levrauts qui naissent couverts de poils, les yeux ouverts, et deviennent autonomes en moins d'un mois."
+    },
+    "iqh": {
+      "pertinence": "La survie du lièvre dépend de l'obstruction visuelle près du sol pour échapper aux prédateurs. Les attributs d'âge, de densité et d'origine permettent de repérer les jeunes régénérations fermées où le couvert bas et la nourriture hivernale coïncident.",
+      "criteres_cles": [
+        "Couvert bas : jeunes peuplements denses de 10 à 35 ans (cl_age 10/30, cl_dens A/B).",
+        "Structure favorable : régénérations après coupe ou chablis avec composante résineuse (origine, gr_ess).",
+        "Milieux complémentaires : aulnaies et bordures de milieux humides (co_ter)."
+      ]
+    }
+  },
+  {
+    "id": "renard_roux",
+    "nom": "Renard roux",
+    "latin": "Vulpes vulpes",
+    "categorie": "Prédateur",
+    "couleur": "#EF6C00",
+    "taxonomie": {
+      "classe": "Mammifères (Mammalia)",
+      "ordre": "Carnivores (Carnivora)",
+      "famille": "Canidés (Canidae)"
+    },
+    "caracteristiques": {
+      "taille": "0,35 à 0,45 m au garrot (0,9 à 1,1 m avec la queue)",
+      "poids": "4 à 7 kg",
+      "longevite": "3 à 6 ans en nature",
+      "resume": "Canidé vif et opportuniste à longue queue touffue terminée de blanc. Très adaptable, il exploite volontiers les milieux perturbés et les lisières où les rongeurs abondent."
+    },
+    "habitats_tags": ["Coupe récente", "Milieu ouvert", "Forêt mixte"],
+    "habitat": "Milieux ouverts, friches, coupes forestières récentes, lisières boisées, bords de cours d'eau et secteurs semi-urbains. Évite les vastes massifs fermés et homogènes dominés par de vieux résineux.",
+    "alimentation": "Campagnols, souris, lièvres, petits fruits, œufs et charognes.",
+    "abri": "Lisières forestières, coupes ouvertes, talus sablonneux bien drainés pour creuser le terrier.",
+    "indices": "Pistes en ligne presque droite (trot aligné), fèces torsadées contenant poils et noyaux sur les chemins.",
+    "reproduction": {
+      "periode": "Janvier à février",
+      "details": "Gestation d'environ 52 jours. Naissance de 4 à 6 renardeaux en mars ou avril dans un terrier creusé en sol sablonneux ou bien drainé, souvent réutilisé d'une année à l'autre."
+    },
+    "iqh": {
+      "pertinence": "Espèce de lisière et d'ouverture, le renard roux répond positivement aux perturbations récentes. Les couches écoforestières identifient les coupes récentes, les peuplements peu denses et les interfaces forêt/milieu ouvert riches en micromammifères.",
+      "criteres_cles": [
+        "Chasse : perturbations récentes de 0 à 10 ans, friches et terrains non forestiers (origine, an_origine, co_ter).",
+        "Lisières : peuplements ouverts à faible densité (cl_dens C/D) en bordure de boisés mixtes.",
+        "Évitement : grands blocs continus de forêts résineuses fermées et denses."
+      ]
+    }
+  },
+  {
+    "id": "loup_gris",
+    "nom": "Loup gris",
+    "latin": "Canis lupus",
+    "categorie": "Prédateur",
+    "couleur": "#546E7A",
+    "taxonomie": {
+      "classe": "Mammifères (Mammalia)",
+      "ordre": "Carnivores (Carnivora)",
+      "famille": "Canidés (Canidae)"
+    },
+    "caracteristiques": {
+      "taille": "0,7 à 0,9 m au garrot (1,4 à 1,9 m avec la queue)",
+      "poids": "28 à 50 kg (mâle), 23 à 38 kg (femelle)",
+      "longevite": "6 à 10 ans en nature",
+      "resume": "Grand canidé social vivant en meutes territoriales couvrant plusieurs centaines de km². Prédateur apical, il joue un rôle écologique clé dans la régulation des populations d'ongulés."
+    },
+    "habitats_tags": ["Forêt mixte", "Milieu humide", "Coupe récente", "Milieu ouvert"],
+    "habitat": "Généraliste forestier peu dépendant d'un seul peuplement : sa présence suit surtout l'abondance des proies (orignal, cerf, castor) et un faible dérangement humain. Emprunte les rivières gelées et chemins forestiers pour patrouiller.",
+    "alimentation": "Orignal, cerf de Virginie et castor (très important du printemps à l'automne).",
+    "abri": "Grands massifs forestiers peu dérangés ; emprunte les chemins forestiers, lacs gelés et rivières pour patrouiller.",
+    "indices": "Grandes empreintes ovales (10 cm+) avec griffes en file indienne, marquages urinaires aux intersections.",
+    "reproduction": {
+      "periode": "Février à mars",
+      "details": "Gestation d'environ 63 jours. Naissance de 4 à 6 louveteaux fin avril ou mai dans une tanière creusée en sol bien drainé près de l'eau, suivie de sites de rendez-vous en été."
+    },
+    "iqh": {
+      "pertinence": "L'IQH du loup reflète avant tout la productivité en proies et la quiétude du territoire. La carte écoforestière permet de repérer les secteurs riches en jeunes coupes (attraction des ongulés), les réseaux hydrographiques (castors et corridors) et les massifs calmes.",
+      "criteres_cles": [
+        "Proies principales : mosaïque forestière favorable à l'orignal et au cerf (jeunes perturbations + abris).",
+        "Proies estivales et corridors : cours d'eau, lacs et milieux humides (co_ter).",
+        "Tanières et quiétude : massifs fermés éloignés des perturbations actives."
+      ]
+    }
+  },
+  {
+    "id": "chouette_rayee",
+    "nom": "Chouette rayée",
+    "latin": "Strix varia",
+    "categorie": "Oiseau de proie",
+    "couleur": "#5E35B1",
+    "taxonomie": {
+      "classe": "Oiseaux (Aves)",
+      "ordre": "Strigiformes",
+      "famille": "Strigidés (Strigidae)"
+    },
+    "caracteristiques": {
+      "taille": "43 à 50 cm de long (envergure : 100 à 115 cm)",
+      "poids": "500 à 1 000 g (femelle plus lourde que le mâle)",
+      "longevite": "10 à 18 ans en nature",
+      "resume": "Rapace nocturne sans aigrettes aux grands yeux brun foncé et au plumage barré sur la poitrine et rayé sur le ventre. Sédentaire, elle est réputée pour son chant territorial puissant."
+    },
+    "habitats_tags": ["Vieille forêt", "Forêt feuillue", "Forêt mixte", "Milieu humide"],
+    "habitat": "Vieilles forêts feuillues et mixtes à couvert continu, souvent près d'un ruisseau, d'un lac ou d'un milieu humide. Requiert de gros arbres matures munis de cavités pour nicher et un sous-bois dégagé pour chasser au vol.",
+    "alimentation": "Petits mammifères forestiers, amphibiens, écrevisses et petits oiseaux.",
+    "abri": "Vieilles forêts matures (70-120 ans, 17 m+) feuillues ou mixtes avec gros arbres à cavités près de l'eau.",
+    "indices": "Chant territorial caractéristique (« Qui-cuit-pour-vous ? »), pelotes de réjection sous les grands résineux.",
+    "reproduction": {
+      "periode": "Février à avril (chants territoriaux dès la fin de l'hiver)",
+      "details": "Ponte de 2 à 4 œufs en mars-avril dans une grande cavité d'arbre ou un ancien nid de rapace. Incubation d'environ 30 jours ; les jeunes quittent le nid après 4 à 5 semaines."
+    },
+    "iqh": {
+      "pertinence": "Espèce indicatrice classique des vieilles forêts. Les champs écoforestiers d'âge, de hauteur et de densité ciblent directement les peuplements matures et surannés capables d'offrir des arbres à gros diamètre (cavités) et un couvert fermé.",
+      "criteres_cles": [
+        "Nidification : feuillus ou mixtes matures et vieux (cl_age 70/90+, cl_haut 1/2, gr_ess feuillus/mixtes).",
+        "Structure de chasse : couvert arboré fermé à semi-fermé (cl_dens A/B) avec sous-étage dégagé.",
+        "Ressources : proximité des milieux humides et cours d'eau (co_ter)."
+      ]
+    }
+  },
+  {
+    "id": "gelinotte_huppee",
+    "nom": "Gélinotte huppée",
+    "latin": "Bonasa umbellus",
+    "categorie": "Petit gibier",
+    "couleur": "#7CB342",
+    "taxonomie": {
+      "classe": "Oiseaux (Aves)",
+      "ordre": "Galliformes",
+      "famille": "Phasianidés (Phasianidae)"
+    },
+    "caracteristiques": {
+      "taille": "40 à 48 cm de long",
+      "poids": "450 à 750 g",
+      "longevite": "2 à 5 ans en nature (jusqu'à 7 ans)",
+      "resume": "Oiseau forestier sédentaire communément appelé « perdrix » au Québec. Se distingue par sa petite huppe, sa collerette sombre et sa queue en éventail barrée d'une large bande noire subterminale."
+    },
+    "habitats_tags": ["Jeune forêt", "Forêt feuillue", "Forêt mixte", "Coupe récente"],
+    "habitat": "Forêts feuillues et mixtes jeunes à intermédiaires, surtout les peuplements riches en peuplier faux-tremble, bouleau et aulne. Recherche les tiges serrées contre les rapaces et les troncs au sol pour le tambourinage.",
+    "alimentation": "Bourgeons et chatons de peuplier faux-tremble et de bouleau en hiver ; feuilles, trèfle, petits fruits et insectes en été.",
+    "abri": "Jeunes peuplements feuillus et gaulis denses (10-35 ans) avec quelques îlots résineux et neige poudreuse pour les gîtes hivernaux.",
+    "indices": "Tambourinage sourd du mâle au printemps, empreintes en étoile dans la neige, fientes en petits amas sous les perchoirs.",
+    "reproduction": {
+      "periode": "Avril à mai (tambourinage des mâles)",
+      "details": "Nidification au sol au pied d'un arbre ou d'un arbuste. Ponte de 9 à 12 œufs incubés environ 24 jours ; les poussins nidifuges suivent aussitôt la femelle."
+    },
+    "iqh": {
+      "pertinence": "L'habitat de la gélinotte dépend étroitement des essences feuillues intolérantes et du rajeunissement forestier. Les codes d'essences (tremble, bouleau) et les classes d'âge (10 à 50 ans) localisent précisément ses zones de nourrissage hivernal et de protection.",
+      "criteres_cles": [
+        "Essences clés : feuillus intolérants et mixtes à tremble/bouleau (gr_ess PE, BO, feuillus).",
+        "Protection et couvées : jeunes peuplements et gaulis denses (cl_age 10/30/50, coupes de 10 à 25 ans).",
+        "Abri hivernal : proximité de petits îlots résineux ou de couvert dense pour la thermorégulation."
+      ]
+    }
+  }
+]
