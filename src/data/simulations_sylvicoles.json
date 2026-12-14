@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "sapiniere-bouleau-blanc",
+    "nom": "Sapinière à bouleau blanc (SAB)",
+    "traitements": {
+      "cprs": {
+        "nom": "Coupe totale (CPRS)",
+        "horizons": {
+          "10": {
+            "structure": "Régénération dense de bouleau blanc, peuplier faux-tremble et arbustes (saules, aulnes) suite à l'ouverture totale du couvert. Tiges dominantes entre 2 et 4 mètres, forte densité de tiges par hectare.",
+            "couvert": "20-30 % (ouvert)",
+            "hauteur": "2 à 4 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Abondance exceptionnelle de brout feuillu et arbustif accessible (1-3 m) dans l'ouverture créée."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "perdant",
+                "raison": "Perte totale du couvert fermé mature et des débris ligneux au sol; habitat inutilisable pour 30-50 ans."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "gagnant",
+                "raison": "Jeune peuplement dense de feuillus (bouleau, tremble) offrant couvert latéral optimal et bourgeons/chats abondants."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Régénération très dense en tiges (1-3 m) procurant couvert latéral optimal et nourriture au pic d'abondance (10-25 ans)."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Peuplement jeune équienne dominé par bouleau et tremble, canopée refermée, début de l'auto-éclaircie. Étage inférieur plus ouvert, régénération d'épinette/ sapin naissante sous couvert.",
+            "couvert": "60-70 % (fermé)",
+            "hauteur": "10 à 14 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Brout moins accessible (cimes > 4 m) et couvert résineux encore insuffisant pour l'abri hivernal majeur."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "perdant",
+                "raison": "Peuplement trop jeune (< 50 ans), structure simple, absence de gros chicots et de débris ligneux grossiers au sol."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Fermeture de la canopée éliminant la strate arbustive dense et les tiges basses nécessaires au couvert et à l'alimentation."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Perte du couvert latéral dense par auto-éclaircie; visibilité accrue au sol rendant l'habitat non optimal."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Forêt mature mixte (bouleau, tremble, sapin, épinette) à structure irrégulière naissante. Trouées naturelles, accumulation de bois mort au sol et chicots de gros diamètre.",
+            "couvert": "70-80 % (fermé)",
+            "hauteur": "18 à 22 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Abri résineux mature (sapinière/épinette) fonctionnel pour l'hiver; trouées naturelles offrant brout renouvelé."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Forêt > 50 ans avec couvert fermé > 50 %, gros débris ligneux, chicots et structure verticale complexe retrouvés."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Présence de résineux pour l'abri hivernal mais absence de jeunes peuplements feuillus denses (stade 10-25 ans) sans nouvelle perturbation."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "neutre",
+                "raison": "Couvert au sol clairsemé en forêt mature; présence locale en bordure de trouées ou en régénération d'épinette, loin du pic optimal."
+              }
+            ]
+          }
+        }
+      },
+      "eclaircie": {
+        "nom": "Éclaircie commerciale",
+        "horizons": {
+          "10": {
+            "structure": "Le couvert reste relativement fermé (>60 %) grâce aux résiduels vigoureux. Une régénération dense de sapin, bouleau blanc et arbustes s'établit (1-3 m).",
+            "couvert": "60-70 % (fermé)",
+            "hauteur": "Dominants 18-22 m; Régénération 1-3 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Maintien de l'abri hivernal résineux et apparition de brout feuillu/arbustif accessible dans la régénération."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "neutre",
+                "raison": "Couvert maintenu > 50 % et structure verticale préservée, mais perturbation temporaire du bois mort au sol par la machinerie."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Présence de bouleau blanc en régénération mais manque de peuplements feuillus denses typiques recherchés."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Développement d'une strate de régénération dense (1-3 m) offrant couvert latéral et nourriture abondante."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Les résiduels de gros diamètre dominent; la régénération est devenue un gaulis dense (5-10 m) refermant l'étage intermédiaire.",
+            "couvert": "75-85 % (très fermé)",
+            "hauteur": "Dominants 22-25 m; Gaulis 5-10 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Abri hivernal optimal mais brout largement hors d'atteinte (> 3 m) dans le gaulis dense."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Arbres résiduels gros diamètre, couvert très fermé, accumulation de chicots et bois mort au sol idéale."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Fermeture de la canopée et dominance résineuse limitent le développement d'arbustes et feuillus denses au sol."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Perte du couvert latéral bas (gaulis > 5 m) et réduction de la nourriture accessible au niveau du sol."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Peuplement mature inégalé à gros bois, forte accumulation de bois mort et chicots, trouées naturelles naissantes.",
+            "couvert": "70-80 % (fermé avec trouées)",
+            "hauteur": "25-28 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Abri thermique résineux exceptionnel; trouées naturelles et chablis commencent à créer du brout localisé."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat optimal : vieux peuplement résineux, couvert fermé, structure complexe, abondance de proies et sites de tanière."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Structure trop mature et résineuse, absence de jeunes peuplements feuillus denses requis."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-étage ouvert sous canopée fermée, absence de régénération dense basse offrant couvert et nourriture."
+              }
+            ]
+          }
+        }
+      },
+      "progressive": {
+        "nom": "Coupe progressive irrégulière",
+        "horizons": {
+          "10": {
+            "structure": "Établissement d'une régénération dense de sapin, bouleau et épinette sur fond de bois résiduel mature. Présence accrue de chicots et bois mort au sol suite à la coupe.",
+            "couvert": "50-60 % (fermé partiel)",
+            "hauteur": "2 à 5 m (régénération), 15-20 m (résidus)",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Disponibilité immédiate de brout feuillu (bouleau, peuplier) et arbustif dans la régénération dense, avec couvert résiduel adjacent pour l'abri."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Maintien d'un couvert >50 % et conservation des chicots/bois mort assurent la continuité de l'habitat et des proies (micromammifères)."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "gagnant",
+                "raison": "Jeune peuplement mixte dense (10-25 ans) dominé par bouleau et tremble offrant couvert latéral optimal et bourgeons alimentaires."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Régénération très dense en tiges (sapin, bouleau, arbustes) atteignant 1-3 m, offrant couvert latéral et nourriture abondante (pic 10-25 ans)."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Peuplement irrégulier multi-cohortes : résidus matures, gaulis de 20-30 ans (pérches) et nouvelle régénération en trouées. Structure verticale complexe.",
+            "couvert": "65-75 % (fermé)",
+            "hauteur": "15-22 m (étage dominant), 5-10 m (sous-étage)",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Abri hivernal excellent en résineux matures, mais brout moins accessible (gaulis en exclusion) hormis trouées récentes."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Structure approchant forêt vieille (>50 ans), couvert fermé continu, abondance de débris ligneux gros diamètres et chicots pour tanière/chasse."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Présence de résineux pour abri et bouleaux matures pour chatons, mais densité de tiges au sol réduite par fermeture du couvert."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Fermeture du couvert limitant la régénération dense basse (< 1-3 m), perte du couvert latéral protecteur et nourriture hors portée."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Forêt vieille à structure irrégulière prononcée : gros bois, trouées naturelles, abondance de bois mort au sol (gros diamètres) et chicots.",
+            "couvert": "70-80 % (très fermé)",
+            "hauteur": "20-25 m (dominants), strates multiples continues",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Abri thermique optimal en résineux géants, mais rareté du brout feuillu accessible (sous-étage ouvert, ombragé)."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat optimal : forêt vieille résineuse/mixte, couvert >70 %, structure complexe, gros bois mort au sol et chicots abondants pour proies/tanières."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Habitat secondaire convenable (abri, chatons bouleau mature, bois mort pour tambourinage), mais manque de jeunes peuplements denses pour l'élevage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-bois clair et herbacé sous couvert dense, absence quasi totale de régénération dense en tiges offrant couvert latéral et nourriture hivernale."
+              }
+            ]
+          }
+        }
+      },
+      "temoin": {
+        "nom": "Sans coupe (évolution naturelle)",
+        "horizons": {
+          "10": {
+            "structure": "Mortalité naturelle (tordeuse, chablis) créant de petites trouées. Régénération de sapin, d'épinette et de noisetier s'exprime en sous-étage.",
+            "couvert": "60-75 % (fermé à semi-fermé, trouées ponctuelles)",
+            "hauteur": "18-22 m (dominant) / 2-5 m (régénération)",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Couvert encore trop fermé limitant la production de brout feuillu accessible au sol."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Maintien d'un couvert fermé, accumulation de chicots et de bois mort au sol favorisant les proies."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Absence de jeunes peuplements feuillus denses (peupliers/bouleaux) requis pour l'abri et l'alimentation."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "neutre",
+                "raison": "Régénération présente mais souvent trop clairsemée sous couvert ou dominée par le sapin (fourrage médiocre)."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Forêt inéquienne à trouées multiples. Remplacement progressif du sapin par l'épinette et le bouleau blanc. Gros bois mort abondant au sol.",
+            "couvert": "60-70 % (fermé, structure complexe multi-étagée)",
+            "hauteur": "20-24 m (dominant) / strates multiples continues",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Brout rare sous couvert dense; seules les trouées de vieillesse offrent un fourrage limité et dispersé."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat optimal: vieux bois, couvert continu, débris ligneux volumineux, structure verticale complexe."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Manque persistant d'ouvertures feuillues denses rajeunies (stade 10-25 ans) pour le tambourinage et l'élevage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Régénération âgée (>4 m) ou trop ouverte au sol; perte du couvert latéral bas dense (1-3 m) optimal."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Forêt vieille à attributs climax (sapinière-épinette). Multi-étagée, chicots nombreux, bois mort volumineux, microtopographie prononcée (trous de souche).",
+            "couvert": "65-80 % (très fermé, trouées de vieillesse éparses)",
+            "hauteur": "22-26 m (dominant) / structure verticale complète",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Quasi absence de brout feuillu; couvert d'abri hivernal présent mais sans nourriture adjacente viable."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat de haute qualité continu: maturité, bois mort, couvert, proies (campagnols) et sites de tanière abondants."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Habitat inadéquat: absence de strate arbustive feuillue dense et jeune pour la couvée et l'alimentation hivernale."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sol forestier nu ou mousseux sous couvert dense; absence totale de régénération dense basse offrant gîte et fourrage."
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "pessiere-noire-mousses",
+    "nom": "Pessière noire à mousses (PEN)",
+    "traitements": {
+      "cprs": {
+        "nom": "Coupe totale (CPRS) - Pessière noire à mousses (PEN)",
+        "horizons": {
+          "10": {
+            "structure": "Régénération dense de peuplements mélangés (épinette noire, pin gris, bouleau blanc, peuplier faux-tremble) atteignant 2-4 m. Abondance de broussailles et de repousses de feuillus tolérants à l'ombre.",
+            "couvert": "20-30 % (ouvert)",
+            "hauteur": "2 à 4 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Abondance exceptionnelle de brout feuillu (bouleau, peuplier, saules) et d'arbustes accessibles à hauteur de museau."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "perdant",
+                "raison": "Perte totale du couvert résineux mature (>50 %) et des débris ligneux gros nécessaires pour la chasse et la thermorégulation."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "gagnant",
+                "raison": "Jeunes peuplements denses de trembles et bouleaux offrant couvert latéral optimal et chatons/boutons floraux abondants."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Régénération très dense en tiges (conifères et feuillus) offrant couvert latéral optimal (1-3 m) et nourriture hivernale abondante."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Peuplement en phase de tige moyenne (7-12 m), dominé par l'épinette noire et le pin gris avec composante feuillue décroissante. Fermeture de la canopée en cours, ombre au sol limitant le brout.",
+            "couvert": "50-70 % (fermeture)",
+            "hauteur": "7 à 12 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Fermeture de la canopée éliminant le brout au sol; couvert résineux encore trop jeune pour servir d'abri thermique hivernal efficace."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "perdant",
+                "raison": "Couverture de canopée suffisante mais absence de structure verticale complexe, de gros bois mort au sol et de chicots pour les sites de repos et mise bas."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Perte de la densité des tiges au niveau du sol (auto-élagage) et maturation des feuillus réduisant la qualité du couvert de protection et de la nourriture."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Disparition de la régénération dense au niveau 1-3 m due à la fermeture de la canopée et à l'auto-élagage, perte du couvert latéral protecteur."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Pessière noire mature (12-18 m) à canopée fermée, structure équienne s'installant. Apparition de trouées naturelles, accumulation de bois mort fin et gros, développement de la strate de mousses.",
+            "couvert": "60-80 % (fermé)",
+            "hauteur": "12 à 18 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Abri thermique hivernal de qualité retrouvé sous le couvert résineux mature, mais absence quasi totale de brout estival au sous-étage moussu."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Retour d'un couvert fermé mature (>50 %) avec structure verticale, gros débris ligneux au sol et chicots offrant sites de repos, mise bas et proies (campagnols)."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Habitat marginal; présence de quelques résineux pour l'abri hivernal mais manque crucial de peuplements feuillus jeunes et denses pour l'alimentation et la parade."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-étage ouvert dominé par les mousses, absence de régénération dense ou d'arbustes offrant le couvert latéral et la nourriture (écorce/boutons) nécessaires."
+              }
+            ]
+          }
+        }
+      },
+      "eclaircie": {
+        "nom": "Éclaircie commerciale",
+        "horizons": {
+          "10": {
+            "structure": "Le couvert résiduel mature (épinettes noires) maintient une fermeture > 60 % tout en laissant pénétrer plus de lumière. La régénération naturelle par marcottage s'active et la strate arbustive (aulne, thé du Labrador) s'étoffe nettement au sol.",
+            "couvert": "60-70 % (fermé)",
+            "hauteur": "12 à 16 m (résidus) / 1 à 3 m (régénération)",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "L'abri hivernal en résineux mature est préservé et la strate arbustive naissante offre du brout accessible."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Le couvert continu > 50 % et la structure de vieille forêt sont maintenus, assurant déplacements et chasse sous couvert."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "L'absence de peuplement feuillu/mixtes dense et jeune (peupliers, bouleaux) ne crée pas l'habitat requis."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "La régénération dense en tiges (marcottes) et l'étoffement arbustif offrent un couvert latéral optimal (1-3 m) et de la nourriture."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Les arbres résiduels ont grossi rapidement (gros bois) et une deuxième strate dense (5-10 m) de régénération avancée structure le peuplement. Le bois mort au sol s'accumule (mortalité, chablis), complexifiant l'habitat.",
+            "couvert": "70-80 % (très fermé, étagé)",
+            "hauteur": "18 à 22 m (étage dominant) / 5 à 10 m (étage intermédiaire)",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "L'étagement dense procure un abri thermique hivernal exceptionnel, bien que le brout feuillu reste limité."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Structure irrégulière, couvert très fermé, gros chicots et gros bois mort au sol : habitat optimal mature atteint."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Le peuplement reste dominé par l'épinette noire sans composante feuillue dense rajeunie nécessaire au tambourinage et à l'élevage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "La régénération a dépassé 3-4 m de hauteur, perdant le couvert latéral bas dense requis pour la protection et l'alimentation hivernale."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Peuplement irrégulier à deux étages bien distincts : vétérans résiduels (gros diamètre, chicots) et cohorte mature issue de la régénération (50 ans). Forte accumulation de bois mort gros diamètre et micro-topographie de vieilles forêts.",
+            "couvert": "75-85 % (très fermé, complexe)",
+            "hauteur": "22 à 25 m+ (vétérans) / 15 à 20 m (cohorte mature)",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Couverture de vieilles forêts résineuses optimale pour l'abri thermique, compensant la faible disponibilité en brout feuillu."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Continuité du couvert, structure complexe, abondance de gros débris ligneux et de cavités : habitat de référence pour l'espèce."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Milieu trop mature, trop ombragé et purement résineux ; absence totale des saulaies/peupleraies jeunes requises."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-bois ouvert sous couvert dense mature, absence de régénération dense basse (1-3 m) nécessaire à l'espèce."
+              }
+            ]
+          }
+        }
+      },
+      "progressive": {
+        "nom": "Coupe progressive irrégulière",
+        "horizons": {
+          "10": {
+            "structure": "Le couvert résiduel mature (60-70 %) domine une régénération dense d'épinette noire et de sapin baumier s'installant dans les trouées créées par le prélèvement de 30-40 %. La structure devient irrégulière avec accumulation de bois mort au sol et conservation de chicots.",
+            "couvert": "55-65 % (fermé mais hétérogène)",
+            "hauteur": "Étage dominant 15-18 m ; régénération 1-3 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Maintien d'abris hivernaux résineux matures adjacents à des trouées offrant du brout feuillu pionnier (bouleau, peuplier) et des arbustes."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Couvert résineux continu > 50 % préservé, structure verticale complexe et abondance de débris ligneux grossiers favorisant les proies et les sites de repos."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Régénération dominée par les résineux (épinette, sapin) avec trop peu de feuillus denses (tremble, bouleau) pour le tambourinage et l'alimentation."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Densité élevée de tiges de régénération résineuse et d'arbustes (1-3 m) dans les trouées offrant couvert latéral optimal et nourriture abondante."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Peuplement inéquienne bien établi avec trois cohortes : vétérans résiduels (20-25 m), gaulis/pérennes (8-12 m) et nouvelle régénération. Bois mort volumineux et chicots abondants créent une structure de vieillesse.",
+            "couvert": "65-75 % (continu, structure irrégulière)",
+            "hauteur": "Étage dominant 20-22 m ; sous-étage 5-10 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Excellent abri résineux mature pour l'hiver mais brout feuillu/arbustif devenu rare car la régénération a dépassé 3 m et le couvert limite la strate herbacée."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat optimal : forêt résineuse mature multi-étagée, couvert fermé, chicots pour la tanière et gros bois mort au sol pour la chasse aux micromammifères."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Absence de peuplements feuillus/mixtes jeunes et denses (10-25 ans) ; le sous-étage est dominé par le sapin/épinette offrant peu de bourgeons et de chatons."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "La régénération a grandi (5-10 m), perdant la densité de tiges à 1-3 m nécessaire au couvert latéral et à l'alimentation hivernale."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Forêt à attributes de vieille forêt : gros bois (25-30 m), trouées de mortalité naturelle comblées par la régénération avancée, microtopographie prononcée, gros chicots et abondance de bois mort en décomposition avancée.",
+            "couvert": "70-80 % (fermé, dynamique de trouées)",
+            "hauteur": "Étage dominant 25-28 m ; strates inférieures continues",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Couverture thermique hivernale exceptionnelle dans les résineux matures, mais quasi-absence de brout accessible (forêt fermée, strate herbacée moussue), limitant la valeur estivale."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat de référence : structure complexe multi-sièculaire, couvert continu, gros bois mort pour tanière/proies, stabilité à long terme de l'habitat."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Milieu trop mature et résineux ; absence totale des stades de succession jeunes feuillus denses requis pour l'alimentation et la parade."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-bois ouvert sous couvert fermé moussu, absence de régénération dense basse (1-3 m) et de strate arbustive fruitière."
+              }
+            ]
+          }
+        }
+      },
+      "temoin": {
+        "nom": "Sans coupe (évolution naturelle) - Pessière noire à mousses (PEN)",
+        "horizons": {
+          "10": {
+            "structure": "Pessière mature dense à canopée fermée, strate moussue continue, début de mortalité naturelle et accumulation de bois mort au sol. Régénération d'épinette noire tolérant l'ombre sous couvert.",
+            "couvert": "75-85 % (fermé)",
+            "hauteur": "12-16 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Abri hivernal thermique excellent mais absence totale de brout feuillu estival dans le sous-bois ombragé."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Couvert résineux mature continu > 50 % et accumulation de débris ligneux offrant abri et proies (micromammifères)."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Absence de peuplements feuillus/mixtes denses jeunes (10-25 ans) nécessaires pour le tambourinage et l'élevage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-bois trop ombragé et dépourvu de régénération dense en tiges (1-3 m) offrant couvert latéral et nourriture."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Forêt ancienne en développement : trouées créées par chablis et TBE, structure irrégulière émergente, chicots abondants, bois mort grossier au sol, régénération en trouées.",
+            "couvert": "55-70 % (hétérogène, trouées)",
+            "hauteur": "16-20 m (dominants), strates inférieures variables",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Abri résineux mature optimal pour l'hiver + brout feuillu/arbustif disponible dans les trouées forestières naturelles."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat climax atteint : forêt vieille > 50 ans, couvert fermé résiduel, chicots, bois mort abondant et structure complexe."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Trouées trop petites et régénération trop résineuse (épinette/sapin) pour créer l'habitat feuillu dense requis."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Régénération en trouées encore clairsemée et dominée par les conifères, couvert latéral insuffisant à 1-3 m."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Forêt ancienne multi-étagée à dynamique de trouées continue, accumulation massive de bois mort, chicots nombreux, mosaïque de cohortes d'âges variés (épinette, sapin, quelques feuillus tolérants).",
+            "couvert": "45-60 % (très hétérogène)",
+            "hauteur": "18-22 m (dominants), toutes classes de hauteur présentes",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Maintien d'abris thermiques performants + brout diversifié et récurrent dans les trouées élargies et pourtour."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat optimal stable à long terme : structure complexe, bois mort continu, proies abondantes, couvert de sécurité permanent."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Présence marginale possible dans les rares trouées colonisées par bouleau/tremble, mais habitat globalement sous-optimal en pessière."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Structure trop forestière et ombrée ; manque de strate arbustive dense continue malgré les trouées."
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "betulaie-blanche",
+    "nom": "Bétulaie blanche / Tremblaie (BOP/PET)",
+    "traitements": {
+      "cprs": {
+        "nom": "Coupe totale (CPRS)",
+        "horizons": {
+          "10": {
+            "structure": "Régénération dense de bouleau blanc et peuplier faux-tremble avec strate arbustive abondante. Disponibilité maximale en brout feuillu.",
+            "couvert": "20-30 % (ouvert)",
+            "hauteur": "2 à 4 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Abondance exceptionnelle de brout feuillu et arbustif accessible dans la jeune régénération dense."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "perdant",
+                "raison": "Effondrement total du couvert résineux mature et perte des débris ligneux gros essentiels à son habitat."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "gagnant",
+                "raison": "Jeune peuplement feuillu dense (bouleau/tremble) offrant couvert latéral optimal et nourriture (chatons, bourgeons)."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Régénération très dense en tiges (1-3 m) procurant couvert latéral parfait et nourriture abondante (écorce, brindilles)."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Peuplement perchier à dominantes feuillues (bouleau, tremble) en auto-éclaircissement. Strate arbustive en déclin, résineux épars en sous-étage.",
+            "couvert": "60-70 % (fermé feuillu)",
+            "hauteur": "10 à 14 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Couronne fermée limitant le brout au sol; absence de couvert résineux fonctionnel pour l'abri hivernal."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "perdant",
+                "raison": "Structure encore dominée par les feuillus, manque de maturité résineuse, de chicots gros et de bois mort au sol."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Sous-étage s'ouvrant avec la fermeture du couvert, perte de la densité de tiges requise pour le tambourinage et l'élevage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Perte de la densité de tiges basses (1-3 m) par croissance en hauteur et auto-éclaircissement naturel."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Forêt mature feuillue (bouleau, tremble) avec trouées créant une structure irrégulière. Sous-étage résineux (sapin, épinette) en développement, bois mort accumulé.",
+            "couvert": "70-80 % (fermé mixte)",
+            "hauteur": "16 à 20 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Brout disponible seulement dans les trouées; couvert résineux encore jeune et insuffisant pour l'abri thermique optimal."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "neutre",
+                "raison": "Développement du sous-étage résineux et accumulation de bois mort améliorent l'habitat, mais le couvert dominant reste feuillu."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Structure mature à sous-étage ouvert inadaptée; absence de jeunes peuplements feuillus denses pour la reproduction."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Structure forestière mature sans régénération dense au niveau du sol (1-3 m) pour le couvert et l'alimentation."
+              }
+            ]
+          }
+        }
+      },
+      "eclaircie": {
+        "nom": "Éclaircie commerciale",
+        "horizons": {
+          "10": {
+            "structure": "Le couvert résiduel de bouleaux et trembles libérés domine toujours, mais la lumière accrue stimule une régénération dense d'arbustes (corymbe, aulne) et de feuillus intolérants, avec une entrée progressive de résineux tolérants (épinette, sapin) si la source de graines est présente.",
+            "couvert": "60-75 % (fermé)",
+            "hauteur": "Étage dominant 18-22 m ; sous-étage 2-5 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Maintien d'un couvert de feuillus offrant un abri partiel et légère augmentation du brout au sous-étage, mais absence de résineux matures pour l'abri hivernal optimal."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Le couvert continu (> 50 %) et la structure verticale naissante sont préservés, maintenant les corridors de déplacement et l'accès aux proies au sol."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "gagnant",
+                "raison": "L'ouverture partielle favorise une strate arbustive et de régénération dense (1-5 m) idéale pour le tambourinage, l'abri et l'alimentation (bourgeons, chatons)."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "La réponse vigoureuse de la régénération et des arbustes crée un couvert latéral dense (1-3 m) offrant nourriture et protection contre les prédateurs."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Les arbres résiduels atteignent de gros diamètres ; la régénération établie forme maintenant un sous-étage cohérent de gaules/petits bois (feuillus et résineux tolérants), créant une structure à deux étages fermée et complexe avec accumulation de bois mort.",
+            "couvert": "75-85 % (très fermé)",
+            "hauteur": "Étage dominant 22-25 m ; sous-étage 10-15 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "La fermeture du couvert a éliminé le brout au sol et l'absence de résineux maturs ne fournit pas l'abri thermique hivernal requis."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "La structure irrégulière à deux étages, le couvert très fermé, les gros bois morts et les chicots offrent un habitat optimal pour la chasse, la reproduction et le repos."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Le sous-étage a grandi au-delà de la hauteur optimale (10-15 m), perdant la densité de tiges au niveau du sol nécessaire pour l'abri et le tambourinage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "La régénération a dépassé 3 m de hauteur, éliminant le couvert latéral bas et la nourriture accessible qui caractérisent l'habitat de pointe."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Peuplement vieillissant à structure irrégulière multi-âges : gros résiduels sénescents, trouées de mortalité naturelle comblées par des résineux tolérants maturs, abondance de chicots, de gros débris ligneux au sol et de micro-habitats (cavités, écorces décollées).",
+            "couvert": "60-80 % (variable, dynamique de trouées)",
+            "hauteur": "Étage dominant 25-28 m ; structure verticale continue",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Forêt mature à couvert fermé offrant très peu de biomasse de brout accessible et toujours dépourvue de peuplements résineux purs pour l'abri de yards d'hiver."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Attributs de vieille forêt maximisés : couvert fermé continu, structure complexe, abondance de sites de tanière (chicots, gros bois mort) et base de proies stable."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Structure forestière mature dominée par les résineux tolérants à l'étage inférieur, manquant des peuplements feuillus jeunes et denses requis pour l'espèce."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-bois ouvert sous le couvert mature, quasi absence de strate de régénération dense (1-3 m) nécessaire pour la couverture et l'alimentation hivernale."
+              }
+            ]
+          }
+        }
+      },
+      "progressive": {
+        "nom": "Coupe progressive irrégulière",
+        "horizons": {
+          "10": {
+            "structure": "Le couvert est partiellement ouvert (prélèvement 30-40 %) avec des résidus matures et une régénération dense de bouleau, tremble et arbustes. Le bois mort et les chicots sont conservés créant une structure hétérogène.",
+            "couvert": "50-60 % (fermé à semi-fermé)",
+            "hauteur": "Régénération 2-5 m ; résidus 18-22 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Abondance de brout feuillu et arbustif dans les trouées lumineuses avec couvert résiduel adjacent pour l'abri."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "neutre",
+                "raison": "Le couvert résiduel maintient une fermeture partielle mais la dominance feuillue limite la qualité de l'abri thermique hivernal."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "gagnant",
+                "raison": "Régénération dense de tremble et bouleau (10-25 ans) idéale pour l'alimentation et la couverture, résidus pour le tambourinage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Densité élevée de tiges de régénération et d'arbustes (1-3 m) offrant couvert latéral et nourriture abondante."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Deuxième intervention réalisée ; structure irrégulière à trois étages bien établie avec augmentation de la composante résineuse (épinette, sapin) en sous-étage. Accumulation de bois mort au sol.",
+            "couvert": "65-75 % (fermé)",
+            "hauteur": "Dominants 15-20 m ; sous-étage 5-12 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Mosaïque de trouées de régénération pour le brout et couvert résineux mature en développement pour l'abri hivernal."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Structure irrégulière mature, couvert fermé, bois mort abondant et composante résineuse significative : habitat optimal."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Présence de poches de jeunes feuillus mais vieillissement global du peuplement réduisant l'étendue de l'habitat optimal."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "neutre",
+                "raison": "La régénération a grandi (5-12 m) et s'est éclaircie, réduisant le couvert latéral bas essentiel pour l'espèce."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Troisième entrée ; forêt inéquienne véritable à dominance résineuse mixte avec gros bois, chicots et gros débris ligneux. Cycle de coupe progressive achevé.",
+            "couvert": "75-85 % (très fermé)",
+            "hauteur": "Dominants 22-26 m ; structure verticale continue",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Excellent abri résineux hivernal mais disponibilité en brout feuillu limitée aux rares trouées et lisière."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Forêt vieille à structure complexe, couvert très fermé, abondance de chicots et débris ligneux : habitat de haute qualité."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Quasi absence de jeunes peuplements feuillus denses (10-25 ans) nécessaires pour l'alimentation hivernale et la couverture."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-bois ouvert sous couvert résineux dense, absence de régénération dense en tiges basses (1-3 m) pour la protection."
+              }
+            ]
+          }
+        }
+      },
+      "temoin": {
+        "nom": "Sans coupe (évolution naturelle)",
+        "horizons": {
+          "10": {
+            "structure": "La bétulaie-tremblaie mature sénescente s'ouvre par mortalité naturelle (chablis, TBE). Régénération de sapin baumier, d'épinette et d'arbustes s'installe dans les trouées.",
+            "couvert": "50-60 % (fermé mais troué)",
+            "hauteur": "18-22 m (étage dominant) + 1-5 m (régénération)",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Apparition de brout dans les trouées mais absence de couvert de résineux matures pour l'abri hivernal."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Accumulation de bois mort et chicots, structure verticale diversifiée et couvert refermant favorable."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Absence de jeunes peuplements denses de tremble/bouleau (10-25 ans), régénération dominée par tolérants."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Développement d'une strate arbustive et de régénération dense (1-3 m) dans les trouées offrant couvert et nourriture."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Transition vers forêt mixte sapin-épinette-feuillus tolérants. Canopée refermée, structure irrégulière, gros bois mort abondant au sol.",
+            "couvert": "70-80 % (fermé)",
+            "hauteur": "20-25 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Canopée fermée limitant le brout, résineux encore en phase de pôles insuffisants pour l'abri thermique hivernal."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Forêt mixte mature avec couvert continu > 50 %, abondance de débris ligneux et structure complexe idéale."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Manque persistant de strate dense de feuillus intolérants jeunes, sous-bois ombragé par les résineux."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Disparition du couvert latéral bas (régénération montée, strate arbustive éliminée par l'ombrage)."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Vieille forêt mixte à résineuse (sapinière-épinette à feuillus). Processus de trouées de vieillesse, gros chicots, bois mort volumineux au sol.",
+            "couvert": "70-85 % (très fermé)",
+            "hauteur": "22-28 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Quasi absence de brout feuillu accessible, couvert de résineux matures présent mais sans aire d'alimentation adjacente."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat optimal : vieille forêt > 50 ans, couvert très fermé, gros bois mort, chicots et structure multi-étagée."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Structure inadaptée : absence de jeunes peuplements feuillus denses, sous-bois trop ouvert et ombragé."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Absence totale de régénération dense basse, habitat forestier mature à couvert fermé défavorable."
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  {
+    "id": "erabliere-bouleau-jaune",
+    "nom": "Érablière à bouleau jaune (ERS/BOJ)",
+    "traitements": {
+      "cprs": {
+        "nom": "Coupe totale (CPRS) - Érablière à bouleau jaune (ERS/BOJ)",
+        "horizons": {
+          "10": {
+            "structure": "Peuplement jeune dense dominé par la régénération de bouleau jaune, d'érable à sucre et de peuplier faux-tremble. Forte densité de tiges (15 000-25 000 tiges/ha) et développement vigoureux de la strate arbustive (corylus, rubus, aulne).",
+            "couvert": "30-40 % (fermeture rapide)",
+            "hauteur": "3 à 5 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Abondance exceptionnelle de brout feuillu (bouleau, peuplier, érable) et arbustif accessible à hauteur de broutage."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "perdant",
+                "raison": "Absence totale de couvert résineux mature, de chicots et de débris ligneux gros diamètre nécessaires pour le gîte et la chasse."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "gagnant",
+                "raison": "Jeune peuplement feuillu dense offrant couvert latéral optimal, nourriture (bourgeons chatons) et tambourinage sur tiges de 3-5 m."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Régénération très dense en tiges et arbustes (1-3 m) offrant couvert latéral optimal et nourriture abondante (écorce, brindilles)."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Peuplement en phase de tige moyenne (gaulis) dominé par le bouleau jaune et l'érable, avec résiduel de peuplier. Fermeture complète de la canopée, auto-élagage débuté, strate arbustive fortement réduite par l'ombrage.",
+            "couvert": "80-90 % (fermé)",
+            "hauteur": "10 à 14 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Disparition quasi totale du brout accessible (strate arbustive éliminée par l'ombrage), couvert trop uniforme sans ouverture."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "perdant",
+                "raison": "Peuplement encore trop jeune, absence de structure verticale complexe, de gros bois mort au sol et de résineux matures pour l'abri thermique."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Couronne fermée limitant le sous-bois, mais présence de bouleaux/peupliers pour bourgeons (chatons) et quelques tiges résiduelles pour tambourinage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Perte du couvert latéral bas (1-3 m) suite à la fermeture de la canopée et l'auto-élagage, prédation accrue."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Forêt mature à structure régulière, dominée par l'érable à sucre et le bouleau jaune (DHP 25-35 cm). Apparition de premiers chicots et bois mort au sol, trouées naturelles débutantes. Sous-bois plus ouvert, régénération tolérante (érable) établie.",
+            "couvert": "70-85 % (fermé, trouées)",
+            "hauteur": "18 à 22 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Meilleure accessibilité au sol et régénération d'érable en trouées, mais absence d'abri résineux mature dense pour l'hiver rigoureux."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Couvre fermé mature atteint, présence de chicots, gros bois mort au sol et structure verticale développée dans un mélange feuillu-résiduel."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Habitat sous-optimal : manque de jeunes peuplements denses adjacents pour l'élevage des couvées, malgré la nourriture (bourgeons) disponible."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "neutre",
+                "raison": "Présence locale de régénération dense en trouées naturelles offrant des poches d'habitat, mais matrice forestière globalement défavorable."
+              }
+            ]
+          }
+        }
+      },
+      "eclaircie": {
+        "nom": "Éclaircie commerciale",
+        "horizons": {
+          "10": {
+            "structure": "Le peuplement résiduel voit ses couronnes s'élargir suite à la libération de 30-35 % de la surface terrière. Une régénération tolérante (érable, sapin) s'installe lentement sous un couvert encore dense.",
+            "couvert": "60-70 % (fermé)",
+            "hauteur": "Dominants 18-22 m ; régénération 1-3 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "L'abri hivernal est maintenu mais l'augmentation du brout feuillu dans les trouées reste modeste."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Le couvert continu > 50 % et la structure mature sont préservés, maintenant un habitat de qualité."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "L'absence de jeunes peuplements feuillus denses (10-25 ans) limite l'habitat de reproduction et d'abri."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "neutre",
+                "raison": "La régénération clairsemée n'offre pas encore la densité de tiges (1-3 m) requise pour un pic d'abondance."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Les arbres résiduels atteignent de gros diamètres ; une seconde cohorte (gaulis/pérches) structure le sous-étage. Le bois mort au sol s'accumule naturellement.",
+            "couvert": "75-85 % (très fermé)",
+            "hauteur": "Dominants 22-26 m ; sous-étage 5-12 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Excellent abri résineux mature en hiver, mais disponibilité en brout feuillu encore faible hors trouées."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Structure irrégulière mature, couvert dense, chicots et débris ligneux abondants : habitat optimal."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Le sous-étage dense mais mature (gaulis) ne remplace pas les jeunes taillis de tremble/bouleau requis."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "neutre",
+                "raison": "Le sous-étage offre un couvert latéral partiel, mais la strate herbacée/arbustive basse s'amenuise sous l'ombrage."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Peuplement à structure quasi-vierge : très gros bois, multi-cohortes, abondants chicots et gros débris ligneux. Croissance diamétrique maximisée sur les tiges résiduelles.",
+            "couvert": "> 85 % (fermé)",
+            "hauteur": "Dominants 26-30 m ; structure verticale complexe",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Abri thermique optimal mais quasi-absence de brout feuillu/arbustif en sous-bois ombragé."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Conditions de vieilles forêts résineuses/mixtes matures pleinement réunies (couvert, structure, proies)."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Habitat inadéquat : manque total de jeunes peuplements feuillus denses pour le tambourinage et l'élevage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-bois ouvert au niveau du sol, absence de régénération dense protectrice et nourricière."
+              }
+            ]
+          }
+        }
+      },
+      "progressive": {
+        "nom": "Coupe progressive irrégulière",
+        "horizons": {
+          "10": {
+            "structure": "La canopée résiduelle maintient un couvert irrégulier avec des trouées colonisées par une régénération dense d'érable à sucre, de bouleau jaune et de bouleau blanc. La strate arbustive (érable bâtard, viorne, framboisier) se développe vigoureusement dans les ouvertures.",
+            "couvert": "60-75 % (fermé à semi-fermé)",
+            "hauteur": "Étage dominant 18-22 m ; régénération 2-5 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "gagnant",
+                "raison": "Les trouées offrent un brout abondant et accessible (framboisier, bouleau, érable) à proximité de couverts résiduels pour l'abri."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "neutre",
+                "raison": "Le couvert reste supérieur à 50 % et les chicots sont conservés, mais la dominance feuillue limite la qualité de l'habitat comparé aux résineux."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "gagnant",
+                "raison": "La régénération dense de feuillus tolérants et intolérants (2-5 m) crée un couvert latéral optimal pour le tambourinage et la couverture."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "gagnant",
+                "raison": "La densité élevée de tiges de régénération et d'arbustes (1-3 m) fournit une couverture latérale et une source de nourriture idéales."
+              }
+            ]
+          },
+          "30": {
+            "structure": "La régénération a atteint le stade gaulis-perches (10-15 m) et comble les trouées, refermant le couvert tout en conservant une structure verticale complexe à trois strates. Une seconde intervention d'éclaircie a pu être réalisée, favorisant les tiges de qualité et l'accumulation de bois mort au sol.",
+            "couvert": "70-85 % (fermé)",
+            "hauteur": "Étage dominant 16-20 m ; sous-étage 5-12 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Le brout feuillu est devenu inaccessible (hauteur > 5 m) et le couvert refermé réduit drastiquement la biomasse au niveau du sol."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "La structure irrégulière mature, le bois mort abondant et le couvert fermé offrent d'excellentes conditions de chasse, de repos et de tanière."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "L'auto-élagage de la régénération a éliminé le couvert latéral dense (1-5 m) nécessaire à la protection et au tambourinage."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "L'espacement des tiges et la perte du couvert bas (1-3 m) suppriment la protection latérale et l'accès facile à l'écorce."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Le peuplement présente des attributs de forêt vieille : gros bois (40-60 cm DBH), structure multi-âges complexe, abondance de chicots de grand diamètre et de gros débris ligneux au sol. La dynamique de trouées naturelles maintient une mosaïque fine.",
+            "couvert": "75-90 % (très fermé)",
+            "hauteur": "Étage dominant 22-26 m ; structure verticale continue",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "L'absence de résineux matures pour l'abri hivernal et l'absence totale de brout accessible rendent l'habitat non fonctionnel."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "L'habitat est optimal : couvert très fermé, gros bois mort pour les tanières, proies abondantes (micromammifères) et structure complexe pour la chasse."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Le sous-bois ouvert et dépourvu de fourrés denses de jeunes feuillus ne convient plus à l'espèce."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Le sous-bois dégagé et l'absence de régénération dense en tiges éliminent le couvert de sécurité et la nourriture hivernale."
+              }
+            ]
+          }
+        }
+      },
+      "temoin": {
+        "nom": "Sans coupe (évolution naturelle) - Érablière à bouleau jaune (ERS/BOJ)",
+        "horizons": {
+          "10": {
+            "structure": "Forêt mature à surmature avec canopée fermée dominée par l'érable à sucre et le bouleau jaune. Dynamique de trouées naturelles créant une régénération clairsemée d'essences tolérantes (érable, sapin, thuya).",
+            "couvert": "75-85 % (fermé)",
+            "hauteur": "20 à 25 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "neutre",
+                "raison": "Abri hivernal adéquat grâce aux résineux résiduels, mais brout feuillu quasi absent en sous-bois dense."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Maintien d'un couvert continu > 50 % et accumulation de débris ligneux gros diamètres favorables aux proies et déplacements."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Absence de jeunes peuplements feuillus denses (10-25 ans) nécessaires pour le tambourinage, l'abri et l'alimentation hivernale."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Régénération trop clairsemée et haute (tolérante à l'ombre) n'offrant pas le couvert latéral dense 1-3 m requis."
+              }
+            ]
+          },
+          "30": {
+            "structure": "Vieille forêt irrégulière avec mortalité accrue des dominants créant des trouées plus larges. Accumulation significative de bois mort au sol et sur pied (chicots). Régénération établie dans les trouées.",
+            "couvert": "65-75 % (fermé à semi-fermé)",
+            "hauteur": "22 à 26 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Couverture de brout feuillu/arbustif toujours très faible malgré les trouées; habitat estival et printanier dégradé à long terme."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Structure idéale atteinte : couvert résiduel dense, abondance de chicots, de CWD gros diamètres et micro-habitats pour proies (campagnols)."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "perdant",
+                "raison": "Manque persistant d'étages arbustifs denses et de jeunes peuplements de tremble/bouleau; habitat sous-optimal pour la reproduction."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "perdant",
+                "raison": "Sous-bois dominé par la régénération tolérante (érable/sapin) peu dense latéralement; absence de repousse vigoureuse de feuillus intolérants."
+              }
+            ]
+          },
+          "50": {
+            "structure": "Forêt vieille-growth (old-growth) à structure inéquienne marquée. Microrelief tourbeux (trous de souche/buttes). Canopée hétérogène, très gros bois mort abondant. Résilience écologique maximale.",
+            "couvert": "60-70 % (fermé hétérogène)",
+            "hauteur": "24 à 28 m",
+            "faune": [
+              {
+                "espece": "Orignal",
+                "statut": "perdant",
+                "raison": "Disponibilité en brout demeurant critique; seul l'abri thermique résiduel est maintenu dans les résineux vétustes."
+              },
+              {
+                "espece": "Martre d'Amérique",
+                "statut": "gagnant",
+                "raison": "Habitat optimal continu : forêt vieille > 50 ans, structure complexe, bois mort massif, couvert fermé et proies abondantes."
+              },
+              {
+                "espece": "Gélinotte huppée",
+                "statut": "neutre",
+                "raison": "Présence locale possible dans les grandes trouées naturelles avec repousse arbustique, mais habitat globalement marginal et fragmenté."
+              },
+              {
+                "espece": "Lièvre d'Amérique",
+                "statut": "neutre",
+                "raison": "Poches d'habitat localisées dans les grandes trouées naturelles où la régénération dense s'installe, mais rare à l'échelle du peuplement."
+              }
+            ]
+          }
+        }
+      }
+    }
+  }
+]

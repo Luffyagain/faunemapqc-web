@@ -8,6 +8,7 @@ import MarkersScreen from './screens/MarkersScreen';
 import TerritoriesScreen from './screens/TerritoriesScreen';
 import WeatherScreen from './screens/WeatherScreen';
 import SurvivalScreen from './screens/SurvivalScreen';
+import SimulateurSylvicole from './components/SimulateurSylvicole';
 import { getDashboardSummary, getProfile, saveProfile } from './data/storage';
 
 const INITIAL_STATS = {
@@ -186,6 +187,8 @@ export default function App() {
 
         {activeScreen === 'dictionary' && <DictionaryScreen />}
 
+        {activeScreen === 'simulator' && <SimulateurSylvicole />}
+
         {activeScreen === 'markers' && (
           <MarkersScreen
             onFocusOnMap={handleFocusOnMap}
@@ -283,6 +286,16 @@ export default function App() {
               onClick={() => navigateFromMenu('dictionary')}
             >
               📖 Dictionnaire écoforestier
+            </button>
+
+            <button
+              type="button"
+              className={`drawer-item ${
+                activeScreen === 'simulator' ? 'active' : ''
+              }`}
+              onClick={() => navigateFromMenu('simulator')}
+            >
+              🌲 Simulateur sylvicole
             </button>
 
             <button
