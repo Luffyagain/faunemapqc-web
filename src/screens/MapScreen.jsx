@@ -232,6 +232,7 @@ export default function MapScreen({
   compassTrigger,
   onOpenMarkersList,
   onOpenTerritories,
+  onSimulatePolygon,
   onDataChanged,
 }) {
   const mapContainerRef = useRef(null);
@@ -2850,6 +2851,38 @@ export default function MapScreen({
               </div>
             )}
           </div>
+
+          {onSimulatePolygon && selectedFeature.gr_ess && (
+            <button
+              type="button"
+              className="btn-primary"
+              style={{
+                width: '100%',
+                marginTop: 10,
+                padding: '10px 12px',
+                background: '#1b5e20',
+                border: '1px solid #66bb6a',
+                color: '#ffffff',
+                fontWeight: 700,
+              }}
+              onClick={() =>
+                onSimulatePolygon({
+                  code: codeComplet,
+                  essences: selectedFeature.gr_ess || '',
+                  label: traduireEssences(selectedFeature.gr_ess),
+                  age: selectedFeature.cl_age
+                    ? dictionnaire.age?.[selectedFeature.cl_age] ||
+                      selectedFeature.cl_age
+                    : null,
+                  densite: selectedFeature.cl_dens || null,
+                  hauteur: selectedFeature.cl_haut || null,
+                  territoire: selectedFeature._territoire?.nom || null,
+                })
+              }
+            >
+              🌲 Simuler une coupe sur ce peuplement
+            </button>
+          )}
         </div>
       )}
 

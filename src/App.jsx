@@ -28,6 +28,7 @@ export default function App() {
   const [activeTerritoryId, setActiveTerritoryId] = useState(null);
   const [zonePickerTrigger, setZonePickerTrigger] = useState(0);
   const [compassTrigger, setCompassTrigger] = useState(0);
+  const [simulatorPolygon, setSimulatorPolygon] = useState(null);
 
   const [profile, setProfile] = useState(null);
   const [profileLoaded, setProfileLoaded] = useState(false);
@@ -96,6 +97,11 @@ export default function App() {
     setActiveScreen('map');
   };
 
+  const handleSimulatePolygon = (polygonInfo) => {
+    setSimulatorPolygon(polygonInfo);
+    setActiveScreen('simulator');
+  };
+
   const navigateFromMenu = (screen) => {
     setMenuVisible(false);
     setActiveScreen(screen);
@@ -160,6 +166,7 @@ export default function App() {
             compassTrigger={compassTrigger}
             onOpenMarkersList={() => setActiveScreen('markers')}
             onOpenTerritories={() => setActiveScreen('territories')}
+            onSimulatePolygon={handleSimulatePolygon}
             onDataChanged={refreshDashboard}
           />
         )}
@@ -187,7 +194,13 @@ export default function App() {
 
         {activeScreen === 'dictionary' && <DictionaryScreen />}
 
-        {activeScreen === 'simulator' && <SimulateurSylvicole />}
+        {activeScreen === 'simulator' && (
+          <SimulateurSylvicole
+            polygonContext={simulatorPolygon}
+            onClearPolygon={() => setSimulatorPolygon(null)}
+            onBackToMap={() => setActiveScreen('map')}
+          />
+        )}
 
         {activeScreen === 'markers' && (
           <MarkersScreen
@@ -319,7 +332,7 @@ export default function App() {
             </button>
 
             <div className="drawer-footer">
-              Bêta 3 • Données stockées sur l'appareil
+              Bêta 3 • Données stockées sur l&apos;appareil
             </div>
           </aside>
 
