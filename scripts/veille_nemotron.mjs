@@ -131,7 +131,7 @@ async function main() {
   const nouvelles = await recupererNouvelles();
   if (nouvelles.length === 0) {
     console.log('ℹ️ Aucune nouvelle récente trouvée cette semaine.');
-    return;
+    process.exit(0);
   }
 
   console.log(`🤖 Synthèse de ${nouvelles.length} articles avec Nemotron...`);
@@ -143,6 +143,7 @@ async function main() {
 
   fs.writeFileSync(ARTICLES_PATH, JSON.stringify(misAJour, null, 2), 'utf-8');
   console.log(`✅ Bulletin ajouté dans ${ARTICLES_PATH} : "${bulletin.titre}"`);
+  process.exit(0);
 }
 
 main().catch((err) => {
