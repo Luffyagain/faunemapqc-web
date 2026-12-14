@@ -1,5 +1,39 @@
 [
   {
+    "id": "veille-2025-08-20",
+    "categorie": "Veille hebdo",
+    "tempsLecture": "3 min",
+    "titre": "Bulletin faune & forêt — 20 août 2025",
+    "resume": "Les 5 points clés scientifiques et réglementaires de la semaine au Québec.",
+    "sections": [
+      {
+        "sousTitre": "1. Grippe aviaire H5N1 : persistance du virus au Canada",
+        "texte": "Le virus H5N1 circule toujours au pays depuis cinq ans sans signe d'essoufflement, ce qui maintient le risque pour la faune aviaire sauvage et les élevages. Une vigilance accrue s'impose lors de la manipulation d'oiseaux morts ou malades."
+      },
+      {
+        "sousTitre": "2. Prix de l'essence et transition énergétique : impacts sur la foresterie",
+        "texte": "La raréfaction des ressources pétrolières et la hausse prévisible du carburant affectent les coûts d'exploitation forestière. La transition vers des équipements moins carbonés devient une nécessité économique et écologique."
+      },
+      {
+        "sousTitre": "3. Coûts énergétiques des bâtiments communautaires en Mauricie",
+        "texte": "Le chauffage d'églises rurales atteint 96 000 $ par an, illustrant la précarité énergétique du patrimoine bâti. Des programmes de rénovation énergétique pourraient réduire l'empreinte carbone locale."
+      },
+      {
+        "sousTitre": "4. Inondations au Népal : leçons pour l'aménagement des bassins versants",
+        "texte": "Trois mois après des inondations catastrophiques, la reconstruction peine. Cet événement rappelle l'importance de la gestion forestière des sols et des zones riveraines pour atténuer les crues, y compris au Québec."
+      },
+      {
+        "sousTitre": "5. Sites de consommation supervisée : une décision judiciaire en Ontario",
+        "texte": "Un juge a jugé inconstitutionnelle la zone tampon autour des sites, permettant le maintien d'un site à Toronto. Cette jurisprudence pourrait influencer les débats sur la réduction des méfaits en milieu rural québécois."
+      }
+    ],
+    "indicesTerrain": [
+      "Signaler toute mortalité anormale d'oiseaux sauvages au 1-877-346-6763 (MFFP).",
+      "Planifier le remplacement progressif des machines forestières par des modèles électriques ou hybrides."
+    ],
+    "source": "Veille automatisée FauneMapQC (Flux publics & Nemotron)"
+  },
+  {
     "id": "veille-2026-12-14",
     "categorie": "Veille hebdo",
     "tempsLecture": "3 min",
