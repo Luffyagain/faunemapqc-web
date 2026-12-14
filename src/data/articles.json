@@ -1,5 +1,73 @@
 [
   {
+    "id": "veille-2026-12-14",
+    "categorie": "Veille hebdo",
+    "tempsLecture": "3 min",
+    "titre": "Bulletin faune & forêt — 13 décembre 2026",
+    "resume": "La grippe aviaire persiste ; coûts énergétiques et précédents juridiques sur les zones tampons interpellent le milieu forestier et faunique québécois.",
+    "sections": [
+      {
+        "sousTitre": "1. Grippe aviaire (H5N1) : le virus s'installe durablement en faune sauvage",
+        "texte": "Le virus H5N1 circule au Canada depuis cinq ans sans signe d'essoufflement, touchant oiseaux sauvages, mammifères et élevages. Cette persistance augmente le risque de réassortiment viral et de transmission à l'humain. Les biologistes rappellent l'importance de la surveillance passive (mortalité anormale) et de la biosécurité sur le terrain."
+      },
+      {
+        "sousTitre": "2. Hausse structurelle du carburant : pression sur la machinerie forestière",
+        "texte": "La raréfaction pétrolière et la transition énergétique annoncent un maintien des prix élevés à la pompe. Pour les entrepreneurs forestiers, cela renforce l'urgence d'optimiser les chantiers (réduction du transport à vide, entretien moteur) et d'évaluer l'électrification ou le biodiesel pour la flotte lourde."
+      },
+      {
+        "sousTitre": "3. Biomasse forestière : opportunité de chauffage vert pour le patrimoine public",
+        "texte": "Face à des factures de chauffage dépassant 96 000 $/an pour certaines paroisses, la biomasse résiduelle (plaquettes, granulés) issue des coupes d'entretien apparaît comme une alternative locale, carboneutre et économique. Les MRC et municipalités forestières sont bien placées pour structurer ces circuits courts."
+      },
+      {
+        "sousTitre": "4. Zones tampons : un jugement ontarien qui fait jurisprudence pour les bandes riveraines",
+        "texte": "La Cour supérieure de l'Ontario a invalidé une zone tampon fixe autour d'un site de consommation, la jugeant arbitraire. Ce principe — l'obligation de justifier scientifiquement la largeur d'une zone de protection — s'applique directement à nos bandes riveraines et corridors fauniques québécois lors de révisions de plans d'aménagement."
+      },
+      {
+        "sousTitre": "5. Approche « Une seule santé » : la faune sentinelle des pandémies",
+        "texte": "La durabilité du H5N1 illustre l'interdépendance santé humaine, animale et écosystémique. Le Québec gagne à intégrer systématiquement les données de surveillance faunique (cerfs, mustélidés, oiseaux) dans les alertes de santé publique, notamment via le Réseau de surveillance de la faune malade du MFFP."
+      }
+    ],
+    "indicesTerrain": [
+      "Signaler toute mortalité groupée d'oiseaux ou mammifères (corneilles, canards, renards) au 1-877-346-6763 (MFFP) sans manipuler les carcasses.",
+      "Sur chantier : vérifier la conformité des bandes riveraines (largeur, composition) selon le guide 2023 pour éviter les non-conformités en cas de contrôle ou litige."
+    ],
+    "source": "Veille automatisée FauneMapQC (Flux publics & Nemotron)"
+  },
+  {
+    "id": "veille-2026-12-13",
+    "categorie": "Veille hebdo",
+    "tempsLecture": "3 min",
+    "titre": "Bulletin faune & forêt — 13 décembre 2026",
+    "resume": "La grippe aviaire H5N1 domine la veille sanitaire ; peu de signaux réglementaires ou forestiers québécois dans le flux actuel.",
+    "sections": [
+      {
+        "sousTitre": "1. Grippe aviaire H5N1 : persistance du virus au Canada",
+        "texte": "Une souche virulente circule depuis cinq ans sans signe d'essoufflement, maintenant le risque de transmission à la faune sauvage (oiseaux d'eau, charognards) et aux élevages. La vigilance reste de mise pour les gestionnaires de milieux humides et les chasseurs d'oiseaux migrateurs."
+      },
+      {
+        "sousTitre": "2. Foresterie & réglementation québécoise : flux calme",
+        "texte": "Aucune nouvelle annonce du MFFP, de la Loi sur les forêts ou des plans de gestion intégrée n'a été relevée dans les flux publics cette semaine. Les chantiers hivernaux se poursuivent selon les normes en vigueur."
+      },
+      {
+        "sousTitre": "3. Faune terrestre : pas de nouveau plan caribou/orignal",
+        "texte": "Le flux ne signale pas de mise à jour des plans de rétablissement du caribou forestier ni de modification des quotas de chasse à l'orignal pour la saison en cours. Surveillance habituelle des inventaires aériens d'hiver."
+      },
+      {
+        "sousTitre": "4. Pêche & habitats aquatiques : silence réglementaire",
+        "texte": "Aucun changement aux règlements de pêche sportive (contingents, tailles, périodes) ni nouveau projet de restauration de frayères signalé par le MELCCFP dans l'actualité environnementale générale."
+      },
+      {
+        "sousTitre": "5. Climat & énergie : transition et coûts carburants",
+        "texte": "L'analyse sur l'inévitable hausse du prix de l'essence rappelle la pression croissante sur la filière forêt-bois (transport, machinerie) et l'intérêt stratégique de la biomasse forestière résiduelle comme levier de transition énergétique régionale."
+      }
+    ],
+    "indicesTerrain": [
+      "Signaler toute mortalité anormale d'oiseaux sauvages (canards, goélands, rapaces) au 1-877-346-6763 (MFFP / Centre québécois sur la santé des animaux sauvages).",
+      "Vérifier les consignes de biosécurité (désinfection bottes/outils) avant d'accéder aux chantiers forestiers ou sites de piégeage en zone humide fréquentée par les oiseaux d'eau."
+    ],
+    "source": "Veille automatisée FauneMapQC (Flux publics & Nemotron)"
+  },
+  {
     "id": "art_orignal_coupes",
     "especeId": "orignal",
     "titre": "Lire les jeunes coupes pour repérer l'orignal",

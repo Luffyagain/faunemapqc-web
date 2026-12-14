@@ -1,0 +1,39 @@
+﻿name: Veille Hebdomadaire Nemotron
+
+on:
+  schedule:
+    - cron: '0 12 * * 1' # Tous les lundis à 7h (heure du Québec)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  veille:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - run: npm ci
+
+      - name: Générer le bulletin avec Nemotron
+        env:
+          NVIDIA_API_KEY: ${{ secrets.NVIDIA_API_KEY }}
+        run: node scripts/veille_nemotron.mjs
+
+      - name: Sauvegarder articles.json sur main
+        run: |
+          git config user.name "FauneMapQC Bot"
+          git config user.email "bot@faunemapqc.local"
+          git add src/data/articles.json
+          git diff --staged --quiet || git commit -m "chore: bulletin veille hebdo Nemotron"
+          git push
+
+      - name: Recompiler et publier sur GitHub Pages
+        run: |
+          npm run build
+          npx gh-pages -d dist -u "FauneMapQC Bot <bot@faunemapqc.local>"
