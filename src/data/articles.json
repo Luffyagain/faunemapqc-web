@@ -3,33 +3,33 @@
     "id": "veille-2026-12-14",
     "categorie": "Veille hebdo",
     "tempsLecture": "3 min",
-    "titre": "Bulletin faune & forêt — 13 décembre 2026",
-    "resume": "La grippe aviaire persiste ; coûts énergétiques et précédents juridiques sur les zones tampons interpellent le milieu forestier et faunique québécois.",
+    "titre": "Bulletin faune & forêt — 14 décembre 2026",
+    "resume": "Les 5 points clés scientifiques et réglementaires de la semaine au Québec.",
     "sections": [
       {
-        "sousTitre": "1. Grippe aviaire (H5N1) : le virus s'installe durablement en faune sauvage",
-        "texte": "Le virus H5N1 circule au Canada depuis cinq ans sans signe d'essoufflement, touchant oiseaux sauvages, mammifères et élevages. Cette persistance augmente le risque de réassortiment viral et de transmission à l'humain. Les biologistes rappellent l'importance de la surveillance passive (mortalité anormale) et de la biosécurité sur le terrain."
+        "sousTitre": "1. Grippe aviaire H5N1 : persistance du virus et risque pandémique",
+        "texte": "La souche H5N1 circule au Canada depuis cinq ans sans signe d'essoufflement. Les experts craignent une adaptation au mammifère, ce qui augmenterait le risque de transmission à l'humain. La surveillance de la faune sauvage (oiseaux d'eau, rapaces, mammifères charognards) reste prioritaire pour détecter toute mutation inquiétante."
       },
       {
-        "sousTitre": "2. Hausse structurelle du carburant : pression sur la machinerie forestière",
-        "texte": "La raréfaction pétrolière et la transition énergétique annoncent un maintien des prix élevés à la pompe. Pour les entrepreneurs forestiers, cela renforce l'urgence d'optimiser les chantiers (réduction du transport à vide, entretien moteur) et d'évaluer l'électrification ou le biodiesel pour la flotte lourde."
+        "sousTitre": "2. Hausse durable du prix de l'essence : impact sur les opérations forestières",
+        "texte": "La raréfaction des ressources pétrolières et la transition énergétique font grimper le carburant. Pour les entreprises forestières et les utilisateurs de VTT/motoneige, cela alourdit le coût des déplacements, du boisement et de l'accès aux territoires de chasse-pêche. Planifier les tournées et optimiser les chargements devient critique."
       },
       {
-        "sousTitre": "3. Biomasse forestière : opportunité de chauffage vert pour le patrimoine public",
-        "texte": "Face à des factures de chauffage dépassant 96 000 $/an pour certaines paroisses, la biomasse résiduelle (plaquettes, granulés) issue des coupes d'entretien apparaît comme une alternative locale, carboneutre et économique. Les MRC et municipalités forestières sont bien placées pour structurer ces circuits courts."
+        "sousTitre": "3. Aucune nouvelle réglementation chasse/pêche au Québec cette semaine",
+        "texte": "Le flux de veille n'a pas relevé de modification aux règlements sur la chasse, la pêche ou le piégeage (dates de saisons, quotas, zones, armes autorisées) pour la période couverte. Les gestionnaires et pratiquants doivent se fier aux dernières versions officielles du MELCCFP."
       },
       {
-        "sousTitre": "4. Zones tampons : un jugement ontarien qui fait jurisprudence pour les bandes riveraines",
-        "texte": "La Cour supérieure de l'Ontario a invalidé une zone tampon fixe autour d'un site de consommation, la jugeant arbitraire. Ce principe — l'obligation de justifier scientifiquement la largeur d'une zone de protection — s'applique directement à nos bandes riveraines et corridors fauniques québécois lors de révisions de plans d'aménagement."
+        "sousTitre": "4. Pas d'alerte sanitaire faunique (autre qu'H5N1) dans le flux",
+        "texte": "Aucun signalement de maladie hémorragique du cerf de Virginie (MHCV), de gale du carcajou, de botulisme ou d'autres pathologies émergentes n'apparaît dans les sources surveillées cette semaine. La vigilance terrain reste de mise pour tout comportement anormal ou mortalité groupée."
       },
       {
-        "sousTitre": "5. Approche « Une seule santé » : la faune sentinelle des pandémies",
-        "texte": "La durabilité du H5N1 illustre l'interdépendance santé humaine, animale et écosystémique. Le Québec gagne à intégrer systématiquement les données de surveillance faunique (cerfs, mustélidés, oiseaux) dans les alertes de santé publique, notamment via le Réseau de surveillance de la faune malade du MFFP."
+        "sousTitre": "5. Aucun dossier forestier majeur (coupes, incendies, ravageurs) rapporté",
+        "texte": "Les actualités du flux ne contiennent pas d'information sur de nouveaux plans d'aménagement, d'épidémies de tordeuse des bourgeons, d'agrile du frêne ou de feux de forêt actifs au Québec. Consulter le SOPFEU et les bulletins du MRNF pour la situation temps réel."
       }
     ],
     "indicesTerrain": [
-      "Signaler toute mortalité groupée d'oiseaux ou mammifères (corneilles, canards, renards) au 1-877-346-6763 (MFFP) sans manipuler les carcasses.",
-      "Sur chantier : vérifier la conformité des bandes riveraines (largeur, composition) selon le guide 2023 pour éviter les non-conformités en cas de contrôle ou litige."
+      "Signaler toute mortalité anormale d'oiseaux (5+ individus) au 1-877-346-6763 (MELCCFP) pour analyse H5N1.",
+      "Optimiser les déplacements en forêt : regrouper les chantiers, vérifier la pression des pneus, privilégier le covoiturage vers les camps."
     ],
     "source": "Veille automatisée FauneMapQC (Flux publics & Nemotron)"
   },
