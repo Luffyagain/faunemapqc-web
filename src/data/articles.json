@@ -1,5 +1,39 @@
 [
   {
+    "id": "veille-2026-12-14",
+    "categorie": "Veille hebdo",
+    "tempsLecture": "3 min",
+    "titre": "Bulletin faune & forêt — 14 décembre 2026",
+    "resume": "Les 5 points clés scientifiques et réglementaires de la semaine au Québec.",
+    "sections": [
+      {
+        "sousTitre": "1. Accident mortel de motoneige en ZEC Martin-Valin",
+        "texte": "Un motoneigiste a été retrouvé sans vie dans la ZEC Martin-Valin au Saguenay–Lac-Saint-Jean. Les services d'urgence ont été alertés samedi; l'enquête se poursuit pour déterminer les causes exactes de l'accident."
+      },
+      {
+        "sousTitre": "2. Sécurité en motoneige : vigilance accrue recommandée",
+        "texte": "Cet événement tragique rappelle l'importance de la prudence sur les sentiers de ZEC en début de saison. Les conditions de glace et de neige peuvent être trompeuses; la vitesse et l'alcool restent les facteurs de risque principaux."
+      },
+      {
+        "sousTitre": "3. Aucune nouvelle réglementaire majeure cette semaine",
+        "texte": "Les flux surveillés n'ont pas rapporté de modification aux règlements sur la chasse, la pêche ou la foresterie au Québec durant la période couverte."
+      },
+      {
+        "sousTitre": "4. Aucune nouvelle majeure sur la faune forestière",
+        "texte": "Aucune étude, inventaire ou alerte sanitaire concernant les espèces fauniques forestières (orignal, caribou, cerf, etc.) n'a été diffusée dans les sources consultées."
+      },
+      {
+        "sousTitre": "5. Aucune nouvelle majeure sur la foresterie",
+        "texte": "Les actualités forestières (aménagement, coupes, incendies, maladies) n'ont pas généré de communiqués significatifs dans les flux publics cette semaine."
+      }
+    ],
+    "indicesTerrain": [
+      "Vérifier les conditions de sentiers (infoZEC, applications) avant toute sortie en motoneige et adapter sa vitesse.",
+      "Rappeler aux usagers le port obligatoire du casque homologué et l'interdiction de conduire avec les facultés affaiblies."
+    ],
+    "source": "Veille automatisée FauneMapQC (Flux publics & Nemotron)"
+  },
+  {
     "id": "veille-2025-08-20",
     "categorie": "Veille hebdo",
     "tempsLecture": "3 min",
@@ -30,40 +64,6 @@
     "indicesTerrain": [
       "Signaler toute mortalité anormale d'oiseaux sauvages au 1-877-346-6763 (MFFP).",
       "Planifier le remplacement progressif des machines forestières par des modèles électriques ou hybrides."
-    ],
-    "source": "Veille automatisée FauneMapQC (Flux publics & Nemotron)"
-  },
-  {
-    "id": "veille-2026-12-14",
-    "categorie": "Veille hebdo",
-    "tempsLecture": "3 min",
-    "titre": "Bulletin faune & forêt — 14 décembre 2026",
-    "resume": "Les 5 points clés scientifiques et réglementaires de la semaine au Québec.",
-    "sections": [
-      {
-        "sousTitre": "1. Grippe aviaire H5N1 : persistance du virus et risque pandémique",
-        "texte": "La souche H5N1 circule au Canada depuis cinq ans sans signe d'essoufflement. Les experts craignent une adaptation au mammifère, ce qui augmenterait le risque de transmission à l'humain. La surveillance de la faune sauvage (oiseaux d'eau, rapaces, mammifères charognards) reste prioritaire pour détecter toute mutation inquiétante."
-      },
-      {
-        "sousTitre": "2. Hausse durable du prix de l'essence : impact sur les opérations forestières",
-        "texte": "La raréfaction des ressources pétrolières et la transition énergétique font grimper le carburant. Pour les entreprises forestières et les utilisateurs de VTT/motoneige, cela alourdit le coût des déplacements, du boisement et de l'accès aux territoires de chasse-pêche. Planifier les tournées et optimiser les chargements devient critique."
-      },
-      {
-        "sousTitre": "3. Aucune nouvelle réglementation chasse/pêche au Québec cette semaine",
-        "texte": "Le flux de veille n'a pas relevé de modification aux règlements sur la chasse, la pêche ou le piégeage (dates de saisons, quotas, zones, armes autorisées) pour la période couverte. Les gestionnaires et pratiquants doivent se fier aux dernières versions officielles du MELCCFP."
-      },
-      {
-        "sousTitre": "4. Pas d'alerte sanitaire faunique (autre qu'H5N1) dans le flux",
-        "texte": "Aucun signalement de maladie hémorragique du cerf de Virginie (MHCV), de gale du carcajou, de botulisme ou d'autres pathologies émergentes n'apparaît dans les sources surveillées cette semaine. La vigilance terrain reste de mise pour tout comportement anormal ou mortalité groupée."
-      },
-      {
-        "sousTitre": "5. Aucun dossier forestier majeur (coupes, incendies, ravageurs) rapporté",
-        "texte": "Les actualités du flux ne contiennent pas d'information sur de nouveaux plans d'aménagement, d'épidémies de tordeuse des bourgeons, d'agrile du frêne ou de feux de forêt actifs au Québec. Consulter le SOPFEU et les bulletins du MRNF pour la situation temps réel."
-      }
-    ],
-    "indicesTerrain": [
-      "Signaler toute mortalité anormale d'oiseaux (5+ individus) au 1-877-346-6763 (MELCCFP) pour analyse H5N1.",
-      "Optimiser les déplacements en forêt : regrouper les chantiers, vérifier la pression des pneus, privilégier le covoiturage vers les camps."
     ],
     "source": "Veille automatisée FauneMapQC (Flux publics & Nemotron)"
   },
