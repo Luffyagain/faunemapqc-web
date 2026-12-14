@@ -33,7 +33,11 @@ jobs:
           git diff --staged --quiet || git commit -m "chore: bulletin veille hebdo Nemotron"
           git push
 
-      - name: Recompiler et publier sur GitHub Pages
-        run: |
-          npm run build
-          npx gh-pages -d dist -u "FauneMapQC Bot <bot@faunemapqc.local>"
+      - name: Recompiler le site
+        run: npm run build
+
+      - name: Publier sur GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
