@@ -9,6 +9,7 @@ import TerritoriesScreen from './screens/TerritoriesScreen';
 import WeatherScreen from './screens/WeatherScreen';
 import SurvivalScreen from './screens/SurvivalScreen';
 import SimulateurSylvicole from './components/SimulateurSylvicole';
+import RegionsCatalogue from './components/RegionsCatalogue';
 import { getDashboardSummary, getProfile, saveProfile } from './data/storage';
 
 const INITIAL_STATS = {
@@ -171,6 +172,12 @@ export default function App() {
           />
         )}
 
+        {activeScreen === 'regions' && (
+          <div style={{ height: '100%', overflowY: 'auto', padding: '0 8px 24px' }}>
+            <RegionsCatalogue onSelectRegionCenter={handleFocusOnMap} />
+          </div>
+        )}
+
         {activeScreen === 'territories' && (
           <TerritoriesScreen
             activeTerritoryId={activeTerritoryId}
@@ -279,6 +286,16 @@ export default function App() {
               onClick={() => navigateFromMenu('home')}
             >
               🏠 Accueil (Tableau de bord)
+            </button>
+
+            <button
+              type="button"
+              className={`drawer-item ${
+                activeScreen === 'regions' ? 'active' : ''
+              }`}
+              onClick={() => navigateFromMenu('regions')}
+            >
+              🗺️ Régions hors-ligne
             </button>
 
             <button

@@ -1,0 +1,167 @@
+[
+  {
+    "id": "mauricie",
+    "nom": "Mauricie / Haute-Mauricie",
+    "secteur": "La Tuque, Mékinac, Shawinigan",
+    "tailleMo": 18,
+    "center": [
+      -72.78,
+      47.43
+    ],
+    "zoom": 11.5,
+    "embedded": true,
+    "version": 1,
+    "sha256": null,
+    "url": null
+  },
+  {
+    "id": "saguenay",
+    "nom": "Saguenay–Lac-Saint-Jean",
+    "secteur": "Ashuapmushuan, Monts-Valin, Lac-Saint-Jean",
+    "tailleMo": 115,
+    "center": [
+      -71.5,
+      48.65
+    ],
+    "zoom": 10.5,
+    "embedded": false,
+    "version": 1,
+    "sha256": "7adac079fa5cf4620fd03187bcabeda1fc8117ea5881792ed0a8a91ed4d3e8ea",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/saguenay_extra_light.mbtiles"
+  },
+  {
+    "id": "laurentides",
+    "nom": "Laurentides",
+    "secteur": "Rouge-Matawin, Papineau-Labelle, Mont-Laurier",
+    "tailleMo": 68,
+    "center": [
+      -74.9,
+      46.65
+    ],
+    "zoom": 10.5,
+    "embedded": false,
+    "version": 1,
+    "sha256": "ced5126dabae36061359b90248708811697cf4f42b2db8a0a67c8f1a8da0c7f9",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/laurentides_extra_light.mbtiles"
+  },
+  {
+    "id": "lanaudiere",
+    "nom": "Lanaudière",
+    "secteur": "Saint-Michel-des-Saints, Mastigouche, ZEC Lavigne",
+    "tailleMo": 46,
+    "center": [
+      -73.85,
+      46.7
+    ],
+    "zoom": 10.5,
+    "embedded": false,
+    "version": 1,
+    "sha256": "405717fd49540bd8867b5b1a50af303ccf68f188bef6560afc97631fd6dc2891",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/lanaudiere_extra_light.mbtiles"
+  },
+  {
+    "id": "outaouais",
+    "nom": "Outaouais",
+    "secteur": "Pontiac, Maniwaki, La Vérendrye Sud",
+    "tailleMo": 93,
+    "center": [
+      -76.2,
+      46.45
+    ],
+    "zoom": 10.5,
+    "embedded": false,
+    "version": 1,
+    "sha256": "ab3bb025625ba9638709ba5fa43c2d295b8c5fb4ad81acb6b29a9dd29ddbb689",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/outaouais_extra_light.mbtiles"
+  },
+  {
+    "id": "abitibi",
+    "nom": "Abitibi-Témiscamingue",
+    "secteur": "La Vérendrye Nord, Rouyn, Val-d'Or, Amos",
+    "tailleMo": 179,
+    "center": [
+      -78.0,
+      48.1
+    ],
+    "zoom": 10.0,
+    "embedded": false,
+    "version": 1,
+    "sha256": "9e3ebfd728a109a4b5fc2efec450040b4a89665acfd41c292e1f310b77fd7497",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/abitibi_extra_light.mbtiles"
+  },
+  {
+    "id": "capitale_charlevoix",
+    "nom": "Capitale-Nationale & Charlevoix",
+    "secteur": "Réserve des Laurentides, Portneuf, Grands-Jardins",
+    "tailleMo": 63,
+    "center": [
+      -71.0,
+      47.45
+    ],
+    "zoom": 10.5,
+    "embedded": false,
+    "version": 1,
+    "sha256": "04b9d8241b0526857f3125a44bfc8821d8a5587d5bb29b62922b6a15b7b22230",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/capitale_charlevoix_extra_light.mbtiles"
+  },
+  {
+    "id": "cote_nord",
+    "nom": "Côte-Nord (Ouest & Centre)",
+    "secteur": "Tadoussac, Forestville, Baie-Comeau, Sept-Îles",
+    "tailleMo": 178,
+    "center": [
+      -68.15,
+      49.25
+    ],
+    "zoom": 10.0,
+    "embedded": false,
+    "version": 1,
+    "sha256": "d789f811fbb755d85280cd09bf668dee89c164810a94be57c50bae023fe252cb",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/cote_nord_extra_light.mbtiles"
+  },
+  {
+    "id": "bas_st_laurent",
+    "nom": "Bas-Saint-Laurent",
+    "secteur": "Rimouski, Duchénier, Témiscouata, Matane",
+    "tailleMo": 51,
+    "center": [
+      -68.4,
+      48.1
+    ],
+    "zoom": 10.5,
+    "embedded": false,
+    "version": 1,
+    "sha256": "e6c6e010f34ccb0de8c00e84428f0cf9f845576510a1258707bd8300c910c8f2",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/bas_st_laurent_extra_light.mbtiles"
+  },
+  {
+    "id": "gaspesie",
+    "nom": "Gaspésie",
+    "secteur": "Chic-Chocs, Matapédia, Gaspé, Baie-des-Chaleurs",
+    "tailleMo": 56,
+    "center": [
+      -65.8,
+      48.65
+    ],
+    "zoom": 10.5,
+    "embedded": false,
+    "version": 1,
+    "sha256": "aa4d6b314f9310b1d9ee14797b3300ce1405cc32ff2269cf1a3df5f9cd711e34",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/gaspesie_extra_light.mbtiles"
+  },
+  {
+    "id": "chaudiere_estrie",
+    "nom": "Estrie & Chaudière-Appalaches",
+    "secteur": "Beauce, Montmagny, Mégantic, Cantons-de-l'Est",
+    "tailleMo": 75,
+    "center": [
+      -71.3,
+      46.1
+    ],
+    "zoom": 10.5,
+    "embedded": false,
+    "version": 1,
+    "sha256": "ec9234708b95e8d95a4d0a0fbc4f70f50d2a815ec0aa8f7bee2502b86d5ab417",
+    "url": "https://github.com/Luffyagain/faunemapqc-web/releases/download/regions-v1/chaudiere_estrie_extra_light.mbtiles"
+  }
+]
