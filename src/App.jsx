@@ -10,7 +10,33 @@ import WeatherScreen from './screens/WeatherScreen';
 import SurvivalScreen from './screens/SurvivalScreen';
 import SimulateurSylvicole from './components/SimulateurSylvicole';
 import RegionsCatalogue from './components/RegionsCatalogue';
+import regionsData from './data/regions.json';
 import { getDashboardSummary, getProfile, saveProfile } from './data/storage';
+
+const ACTIVE_REGION_STORAGE_KEY = 'faunemap_web_active_region_v1';
+
+const DEFAULT_REGION =
+  (Array.isArray(regionsData) &&
+    regionsData.find((r) => r?.id === 'mauricie')) || {
+    id: 'mauricie',
+    nom: 'Mauricie / Haute-Mauricie',
+    center: [-72.78, 47.43],
+    zoom: 11.5,
+    embedded: true,
+  };
+
+function loadSavedRegion() {
+  try {
+    const savedId = window.localStorage.getItem(ACTIVE_REGION_STORAGE_KEY);
+    if (savedId && Array.isArray(regionsData)) {
+      const found = regionsData.find((r) => r?.id === savedId);
+      if (found) return found;
+    }
+  } catch {
+    // Ignore si localStorage indisponible
+  }
+  return DEFAULT_REGION;
+}
 
 const INITIAL_STATS = {
   totalMarkers: 0,
@@ -25,6 +51,7 @@ const INITIAL_STATS = {
 export default function App() {
   const [activeScreen, setActiveScreen] = useState('home');
   const [activeSpecies, setActiveSpecies] = useState('orignal');
+  const [activeRegion, setActiveRegion] = useState(loadSavedRegion);
   const [mapFocusTarget, setMapFocusTarget] = useState(null);
   const [activeTerritoryId, setActiveTerritoryId] = useState(null);
   const [zonePickerTrigger, setZonePickerTrigger] = useState(0);
@@ -85,6 +112,32 @@ export default function App() {
       setActiveTerritoryId(target.territoryId);
     }
     setMapFocusTarget({ ...target, ts: Date.now() });
+    setActiveScreen('map');
+  };
+
+  const handleActivateRegion = (region) => {
+    const nextRegion = region || DEFAULT_REGION;
+    setActiveRegion(nextRegion);
+    try {
+      window.localStorage.setItem(ACTIVE_REGION_STORAGE_KEY, nextRegion.id);
+    } catch {
+      // Ignore
+    }
+
+    if (
+      Array.isArray(nextRegion.center) &&
+      nextRegion.center.length >= 2 &&
+      Number.isFinite(Number(nextRegion.center[0])) &&
+      Number.isFinite(Number(nextRegion.center[1]))
+    ) {
+      setMapFocusTarget({
+        lon: Number(nextRegion.center[0]),
+        lat: Number(nextRegion.center[1]),
+        zoom: Math.max(Number(nextRegion.zoom) || 10.5, 10.5),
+        ts: Date.now(),
+      });
+    }
+
     setActiveScreen('map');
   };
 
@@ -160,6 +213,7 @@ export default function App() {
           <MapScreen
             activeSpecies={activeSpecies}
             onSelectSpecies={setActiveSpecies}
+            activeRegion={activeRegion}
             focusTarget={mapFocusTarget}
             activeTerritoryId={activeTerritoryId}
             onSelectTerritory={setActiveTerritoryId}
@@ -167,6 +221,7 @@ export default function App() {
             compassTrigger={compassTrigger}
             onOpenMarkersList={() => setActiveScreen('markers')}
             onOpenTerritories={() => setActiveScreen('territories')}
+            onOpenRegions={() => setActiveScreen('regions')}
             onSimulatePolygon={handleSimulatePolygon}
             onDataChanged={refreshDashboard}
           />
@@ -174,7 +229,10 @@ export default function App() {
 
         {activeScreen === 'regions' && (
           <div style={{ height: '100%', overflowY: 'auto', padding: '0 8px 24px' }}>
-            <RegionsCatalogue onSelectRegionCenter={handleFocusOnMap} />
+            <RegionsCatalogue
+              activeRegionId={activeRegion?.id}
+              onActivateRegion={handleActivateRegion}
+            />
           </div>
         )}
 
@@ -295,7 +353,7 @@ export default function App() {
               }`}
               onClick={() => navigateFromMenu('regions')}
             >
-              🗺️ Régions hors-ligne
+              🗺️ Régions du Québec
             </button>
 
             <button

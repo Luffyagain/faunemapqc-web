@@ -67,6 +67,29 @@ maplibregl.addProtocol('pmtiles', (params, abortController) =>
   pmtilesProtocol.tile(params, abortController)
 );
 
+const R2_PMTILES_BASE_URL =
+  'https://pub-5eaca8d320a94f6d836fe3215ba2dfcf.r2.dev';
+const REGION_ID_REGEX = /^[a-z0-9_]{2,40}$/;
+const registeredPmtilesUrls = new Set();
+
+const getRegionPmtilesHttpUrl = (regionId) => {
+  if (
+    !regionId ||
+    regionId === 'mauricie' ||
+    !REGION_ID_REGEX.test(regionId)
+  ) {
+    return new URL('./mauricie_extra_light.pmtiles', window.location.href).href;
+  }
+  return `${R2_PMTILES_BASE_URL}/${regionId}_extra_light.pmtiles`;
+};
+
+const ensurePmtilesRegistered = (url) => {
+  if (!registeredPmtilesUrls.has(url)) {
+    pmtilesProtocol.add(new PMTiles(url));
+    registeredPmtilesUrls.add(url);
+  }
+};
+
 const INITIAL_CENTER = [-72.78, 47.43];
 const INITIAL_ZOOM = 11.5;
 
@@ -225,6 +248,7 @@ const collecterPeuplementsDansZone = (map, polygonCoords, center) => {
 export default function MapScreen({
   activeSpecies = 'orignal',
   onSelectSpecies,
+  activeRegion,
   focusTarget,
   activeTerritoryId,
   onSelectTerritory,
@@ -232,11 +256,13 @@ export default function MapScreen({
   compassTrigger,
   onOpenMarkersList,
   onOpenTerritories,
+  onOpenRegions,
   onSimulatePolygon,
   onDataChanged,
 }) {
   const mapContainerRef = useRef(null);
   const mapRef = useRef(null);
+  const loadedRegionIdRef = useRef(null);
   const territoiresRef = useRef(null);
   const domMarkersRef = useRef([]);
   const copyTimerRef = useRef(null);
@@ -259,9 +285,49 @@ export default function MapScreen({
     showTerritories: true,
   });
 
+  const activeRegionId = activeRegion?.id || 'mauricie';
+  const activeRegionName = activeRegion?.nom || 'Mauricie / Haute-Mauricie';
+
+  const regionCenter = useMemo(() => {
+    if (
+      Array.isArray(activeRegion?.center) &&
+      activeRegion.center.length >= 2 &&
+      Number.isFinite(Number(activeRegion.center[0])) &&
+      Number.isFinite(Number(activeRegion.center[1]))
+    ) {
+      return [Number(activeRegion.center[0]), Number(activeRegion.center[1])];
+    }
+    return INITIAL_CENTER;
+  }, [activeRegion]);
+
+  const regionZoom = useMemo(() => {
+    const z = Number(activeRegion?.zoom);
+    return Number.isFinite(z) && z >= 5 && z <= 18
+      ? Math.max(z, 10.5)
+      : INITIAL_ZOOM;
+  }, [activeRegion]);
+
+  const startCenter = useMemo(() => {
+    if (
+      focusTarget &&
+      Number.isFinite(focusTarget.lon) &&
+      Number.isFinite(focusTarget.lat)
+    ) {
+      return [focusTarget.lon, focusTarget.lat];
+    }
+    return regionCenter;
+  }, [focusTarget, regionCenter]);
+
+  const startZoom = useMemo(() => {
+    if (focusTarget && Number.isFinite(focusTarget.zoom)) {
+      return focusTarget.zoom;
+    }
+    return regionZoom;
+  }, [focusTarget, regionZoom]);
+
   const [mapLoaded, setMapLoaded] = useState(false);
-  const [zoomLevel, setZoomLevel] = useState(INITIAL_ZOOM);
-  const [viewCenter, setViewCenter] = useState(INITIAL_CENTER);
+  const [zoomLevel, setZoomLevel] = useState(startZoom);
+  const [viewCenter, setViewCenter] = useState(startCenter);
 
   const [settings, setSettings] = useState(settingsRef.current);
   const [layersModalVisible, setLayersModalVisible] = useState(false);
@@ -301,7 +367,7 @@ export default function MapScreen({
   const [selectedMarker, setSelectedMarker] = useState(null);
   const [markerModalVisible, setMarkerModalVisible] = useState(false);
   const [editingMarkerId, setEditingMarkerId] = useState(null);
-  const [draftCoord, setDraftCoord] = useState(INITIAL_CENTER);
+  const [draftCoord, setDraftCoord] = useState(startCenter);
   const [draftType, setDraftType] = useState('observation');
   const [draftSpeciesId, setDraftSpeciesId] = useState('orignal');
   const [draftIndice, setDraftIndice] = useState(INDICES_OBSERVATION[0]);
@@ -337,6 +403,12 @@ export default function MapScreen({
   const [pendingZoneGeom, setPendingZoneGeom] = useState(null);
   const [pendingEcoSummary, setPendingEcoSummary] = useState(null);
 
+  const regleActive = REGLES_IQH[activeSpecies] || REGLES_IQH.aucun;
+  const regleActiveRef = useRef(regleActive);
+  useEffect(() => {
+    regleActiveRef.current = regleActive;
+  }, [regleActive]);
+
   useEffect(() => {
     settingsRef.current = settings;
   }, [settings]);
@@ -347,7 +419,6 @@ export default function MapScreen({
     isPickingZoneRef.current = isPickingZone;
   }, [isPickingZone]);
 
-  const regleActive = REGLES_IQH[activeSpecies] || REGLES_IQH.aucun;
   const sentinelCfg = useMemo(
     () => getSentinelBasemapConfig(settings),
     [
@@ -525,28 +596,26 @@ export default function MapScreen({
     if (key === 'showMarkers' && !value) setSelectedMarker(null);
   };
 
-  // Initialisation MapLibre GL JS
+  // Initialisation MapLibre GL JS (avec la région active)
   useEffect(() => {
     if (!mapContainerRef.current || mapRef.current) return;
 
-    const pmtilesUrl = new URL(
-      './mauricie_extra_light.pmtiles',
-      window.location.href
-    ).href;
+    const pmtilesUrl = getRegionPmtilesHttpUrl(activeRegionId);
     const zecUrl = new URL(
       './territoires_fauniques.json',
       window.location.href
     ).href;
 
-    pmtilesProtocol.add(new PMTiles(pmtilesUrl));
+    ensurePmtilesRegistered(pmtilesUrl);
+    loadedRegionIdRef.current = activeRegionId;
 
     const initialFill = (REGLES_IQH[activeSpecies] || REGLES_IQH.orignal)
       .fillColor;
 
     const map = new maplibregl.Map({
       container: mapContainerRef.current,
-      center: INITIAL_CENTER,
-      zoom: INITIAL_ZOOM,
+      center: startCenter,
+      zoom: startZoom,
       attributionControl: false,
       preserveDrawingBuffer: true,
       style: {
@@ -834,7 +903,7 @@ export default function MapScreen({
           ? trouverTerritoire(lng, lat, territoiresRef.current)
           : null;
 
-      if (curSettings.showForet) {
+      if (curSettings.showForet && map.getLayer('foret-fill')) {
         const feats = map.queryRenderedFeatures(e.point, {
           layers: ['foret-fill'],
         });
@@ -866,11 +935,70 @@ export default function MapScreen({
     return () => {
       domMarkersRef.current.forEach((m) => m.remove());
       domMarkersRef.current = [];
+      loadedRegionIdRef.current = null;
       setMapLoaded(false);
       map.remove();
       mapRef.current = null;
     };
   }, []);
+
+  // Changement dynamique de source PMTiles si la région change à chaud
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map || !mapLoaded || loadedRegionIdRef.current === activeRegionId) {
+      return;
+    }
+
+    const nextUrl = getRegionPmtilesHttpUrl(activeRegionId);
+    ensurePmtilesRegistered(nextUrl);
+
+    if (map.getLayer('foret-outline')) map.removeLayer('foret-outline');
+    if (map.getLayer('foret-fill')) map.removeLayer('foret-fill');
+    if (map.getSource('foret-source')) map.removeSource('foret-source');
+
+    map.addSource('foret-source', {
+      type: 'vector',
+      tiles: [`pmtiles://${nextUrl}/{z}/{x}/{y}`],
+      minzoom: 10,
+      maxzoom: 10,
+    });
+
+    const visibility = settingsRef.current.showForet ? 'visible' : 'none';
+    const beforeLayer = map.getLayer('hybrid-labels-layer')
+      ? 'hybrid-labels-layer'
+      : undefined;
+
+    map.addLayer(
+      {
+        id: 'foret-fill',
+        type: 'fill',
+        source: 'foret-source',
+        'source-layer': 'ecoforet_light',
+        layout: { visibility },
+        paint: { 'fill-color': regleActiveRef.current.fillColor },
+      },
+      beforeLayer
+    );
+
+    map.addLayer(
+      {
+        id: 'foret-outline',
+        type: 'line',
+        source: 'foret-source',
+        'source-layer': 'ecoforet_light',
+        layout: { visibility },
+        paint: {
+          'line-color': 'rgba(255, 255, 255, 0.35)',
+          'line-width': 0.8,
+        },
+      },
+      beforeLayer
+    );
+
+    loadedRegionIdRef.current = activeRegionId;
+    setSelectedFeature(null);
+    setInspectedSpeciesId(null);
+  }, [activeRegionId, mapLoaded]);
 
   useEffect(() => {
     const map = mapRef.current;
@@ -1330,8 +1458,8 @@ export default function MapScreen({
 
   const centrerSurSecteur = () => {
     mapRef.current?.easeTo({
-      center: INITIAL_CENTER,
-      zoom: INITIAL_ZOOM,
+      center: regionCenter,
+      zoom: regionZoom,
       duration: 700,
     });
   };
@@ -1828,7 +1956,8 @@ export default function MapScreen({
 
         {settings.showForet && zoomLevel < 10 && !isMeasuring && !isPickingZone && (
           <div className="zoom-hint">
-            🔍 Zoomez sur la Mauricie pour afficher les peuplements forestiers
+            🔍 Zoomez sur {activeRegionName} pour afficher les peuplements
+            forestiers
           </div>
         )}
 
@@ -2269,16 +2398,29 @@ export default function MapScreen({
                   {basemapInfo.sublabel})
                   {settings.showRelief ? ' + Relief' : ''}
                 </div>
-                {settings.showForet &&
-                  regleActive.legende.map((item, idx) => (
-                    <div key={idx} className="legend-row">
-                      <span
-                        className="legend-swatch"
-                        style={{ backgroundColor: item.couleur }}
-                      />
-                      <span>{item.label}</span>
+                {settings.showForet && (
+                  <>
+                    <div
+                      style={{
+                        color: '#BDBDBD',
+                        fontSize: 10.5,
+                        fontWeight: 700,
+                        marginBottom: 3,
+                      }}
+                    >
+                      IQH — {regleActive.nom} ({activeRegionName})
                     </div>
-                  ))}
+                    {regleActive.legende.map((item, idx) => (
+                      <div key={idx} className="legend-row">
+                        <span
+                          className="legend-swatch"
+                          style={{ backgroundColor: item.couleur }}
+                        />
+                        <span>{item.label}</span>
+                      </div>
+                    ))}
+                  </>
+                )}
                 {settings.showZec && (
                   <div className="legend-row">
                     <span
@@ -3025,12 +3167,32 @@ export default function MapScreen({
               />
             </label>
 
-            {onOpenTerritories && (
+            {onOpenRegions && (
               <button
                 type="button"
                 className="btn-primary"
                 style={{
                   marginTop: 10,
+                  background: '#1B3A20',
+                  border: '1px solid #66BB6A',
+                  color: '#E8F5E9',
+                  padding: 10,
+                }}
+                onClick={() => {
+                  setLayersModalVisible(false);
+                  onOpenRegions();
+                }}
+              >
+                🗺️ Région active : {activeRegionName} (changer)
+              </button>
+            )}
+
+            {onOpenTerritories && (
+              <button
+                type="button"
+                className="btn-primary"
+                style={{
+                  marginTop: 8,
                   background: '#FFA726',
                   color: '#181818',
                   padding: 10,
